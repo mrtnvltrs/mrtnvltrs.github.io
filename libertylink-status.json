@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:28:11.612Z",
+  "updatedAt": "2026-12-25T22:34:19.978Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Nově prošly testy také VIP konvoj a prototyp synchronizace filmové kamery. Nativní LAN chat funguje ve skutečném lokálním síťovém testu; integrace a ověření kompletní kampaně pokračují.",
+  "summary": "Společné interní sestavení serveru, filmové kamery, miniher a launcherů prošlo síťovými testy a kompilací obou platforem. Rozšiřuje se pokrytí kampaně, sociální funkce, doprava a další aktivity.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Dílčí příběhové interakce a prototyp synchronizace filmové kamery prošly síťovými testy a kompilací obou adaptérů. Celá kampaň a ukládání nejsou ověřeny."
+      "detail": "Filmová kamera je v interní integraci; výsledky mise a ukončení pokusu na obou platformách prošly dílčími testy. Rozšiřuje se pokrytí dalších misí. Celá kampaň a uložení nejsou ověřeny."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Synchronizace hráčů, vozidel a některých NPC je vyvíjena; kompletní fyzika, škody a policejní systém zbývají."
+      "detail": "Pohyblivá hostitelská doprava má experimentální síťový prototyp. Ověření duplicit, plné fyziky, poškození a policejního systému zbývá."
     },
     {
       "id": "minigames",
@@ -46,13 +46,13 @@
       "id": "social",
       "title": "LAN chat, party a statistiky",
       "state": "working",
-      "detail": "Dva nativní klienti se skutečným serverem ověřili chat. Serverové pozvánky a statistiky prošly testy; klientské rozhraní se dokončuje."
+      "detail": "Server chatu, pozvánek a statistik je v interní integraci. Obě nativní rozhraní prošla síťovými testy a kompilací; živé ovládání zbývá."
     },
     {
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Pracovní aktivity, garáže a další režimy se připravují. Rozšíření herního světa a kompletní hraní čekají na ověření."
+      "detail": "Pracovní aktivity prošly 24 testy samostatného modulu, garáže se prověřují. Zombie vlny mají hostitelský prototyp; plný společný režim a další aktivity zatím nejsou hotové."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T22:34:19.978Z",
+      "title": "Společná interní integrace prošla testy",
+      "detail": "Go, skutečné UDP testy, nativní adaptéry a Windows launcher ověřeny na sestavení. Další samostatné moduly pokračují."
+    },
     {
       "time": "2026-12-25T22:28:11.612Z",
       "title": "VIP konvoj, nativní chat a filmová kamera",
