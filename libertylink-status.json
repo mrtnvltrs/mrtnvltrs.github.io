@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:53:06.789Z",
+  "updatedAt": "2026-12-25T22:58:39.506Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Windows interní sestavení včetně instalátoru a nativního adaptéru úspěšně dokončeno. Mac právě sestavuje launcher a server. Třetí integrační kandidát prošel 28 testy a čeká na dokončení tohoto CI.",
+  "summary": "První kompletní interní CI skončilo úspěšně na Macu i Windows. Nová integrovaná sada s taxi, hostitelskými zombie vlnami, správou hráčů a dalšími scénáři kampaně prošla 28 testy a právě se sestavuje.",
   "milestones": [
     {
       "id": "stability",
@@ -16,13 +16,13 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Windows interní sestavení včetně instalátoru dokončeno. Mac CI sestavuje aplikaci. Skutečné ovládání launcherů stále vyžaduje herní ověření."
+      "detail": "První interní sestavení obou launcherů a Windows instalátoru úspěšně dokončeno. Živé ovládání a kompletní propojení hry se stále musí ověřit."
     },
     {
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Rozpoznávání 33 kandidátů příběhových misí prošlo síťovými testy. Závěrečné scénáře a skutečné oddělení uložených pozic se ověřují; celá kampaň ještě není hratelně potvrzena."
+      "detail": "Aktuální interní integrace rozpoznává 33 příběhových kandidátů. Nový katalog 85 kandidátů prošel síťovými testy včetně kompatibility; skutečná hratelnost a savy nejsou potvrzené."
     },
     {
       "id": "world",
@@ -34,13 +34,13 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "VIP, Cops & Robbers, Time Trial a závody prošly regresí. Zombie vlny jsou ověřený hostitelský prototyp s diváky, nikoli sdílený NPC boj."
+      "detail": "Zombie vlny mají hostitelský prototyp s diváky v interní integraci; závody, Time Trial, Cops & Robbers a VIP konvoj prošly regresí. Sdílený NPC boj a Deathmatch nejsou funkčně potvrzené."
     },
     {
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Odebrání hráče z relace a hostitelem povolená volba avatara viditelného spoluhráčům prošly UDP testy. Skutečná lokální změna postavy a živé ovládání zbývají."
+      "detail": "Hostitelské odebrání hráče je součástí aktuální interní integrace. Hostitelem povolený peer-visible avatar i odvolání práv prošly testy; lokální změna postavy zůstává neověřená."
     },
     {
       "id": "social",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Windows interní CI skončilo úspěšně; macOS právě běží. Další kandidát je připravený. Finální 1.0 vydáme až po kompletním ověření."
+      "detail": "První interní CI Mac i Windows úspěšná; další kandidát se právě sestavuje. Žádné mezivydání ani finální 1.0, dokud není kompletní živé ověření."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T22:58:39.506Z",
+      "title": "První kompletní interní CI úspěšná",
+      "detail": "Obě platformy dokončily sestavení a testy. Nová integrována sada spustila další interní CI; nejde o release."
+    },
     {
       "time": "2026-12-25T22:53:06.789Z",
       "title": "Windows interní sestavení dokončeno",
