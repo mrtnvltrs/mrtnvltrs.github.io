@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:47:30.131Z",
+  "updatedAt": "2026-12-25T22:53:06.789Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Připravovaná interní sada zahrnuje 33 kandidátů příběhových misí, taxi checkpointy, hostitelské zombie vlny a správu hráčů. Dílčí testy prošly; Windows CI právě kompiluje herní adaptér.",
+  "summary": "Windows interní sestavení včetně instalátoru a nativního adaptéru úspěšně dokončeno. Mac právě sestavuje launcher a server. Třetí integrační kandidát prošel 28 testy a čeká na dokončení tohoto CI.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Obě aplikace zkompilovány; opravené ovládání Windows prošlo 15 testy. Zbývá ověřit skutečné rozhraní."
+      "detail": "Windows interní sestavení včetně instalátoru dokončeno. Mac CI sestavuje aplikaci. Skutečné ovládání launcherů stále vyžaduje herní ověření."
     },
     {
       "id": "story",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Taxi checkpointy prošly skutečnou UDP regresí. Garáže i byty mají prověřenou serverovou logiku; skutečné herní efekty, další vozidla a aktivity se doplňují."
+      "detail": "Taxi i nákladní checkpointové aktivity prošly skutečnými síťovými testy jako dílčí prototypy. Garáže, byty a kooperativní aktivity mají prověřenou serverovou logiku; skutečné herní efekty zbývají."
     },
     {
       "id": "reports",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "První interní Windows sestavení prošlo testy serveru a instalátoru, kompiluje nativní adaptér. Mac následuje. Finální 1.0 až po kompletním ověření."
+      "detail": "Windows interní CI skončilo úspěšně; macOS právě běží. Další kandidát je připravený. Finální 1.0 vydáme až po kompletním ověření."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T22:53:06.789Z",
+      "title": "Windows interní sestavení dokončeno",
+      "detail": "Windows nativní adaptér a instalátor vytvořeny; macOS právě kompiluje. Nové vydání zatím nevzniklo."
+    },
     {
       "time": "2026-12-25T22:47:30.131Z",
       "title": "Rozšíření kampaně, taxi a správy hostitele",
