@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:34:19.978Z",
+  "updatedAt": "2026-12-25T22:40:40.199Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Společné interní sestavení serveru, filmové kamery, miniher a launcherů prošlo síťovými testy a kompilací obou platforem. Rozšiřuje se pokrytí kampaně, sociální funkce, doprava a další aktivity.",
+  "summary": "Druhá společná integrace prošla 24 nativními a skutečnými síťovými testy. Interní CI nyní sestavuje Mac a Windows. Příběhový co-op, stabilita a další režimy stále potřebují skutečné herní ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -22,37 +22,37 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Filmová kamera je v interní integraci; výsledky mise a ukončení pokusu na obou platformách prošly dílčími testy. Rozšiřuje se pokrytí dalších misí. Celá kampaň a uložení nejsou ověřeny."
+      "detail": "Filmová kamera a ukončení pokusu o misi jsou v interní integraci; rozšiřujeme pokrytí kandidátů dalších misí. Celá kampaň a uložení nejsou ověřeny."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Pohyblivá hostitelská doprava má experimentální síťový prototyp. Ověření duplicit, plné fyziky, poškození a policejního systému zbývá."
+      "detail": "Pohyblivá hostitelská doprava je v integraci jako vypnutý experiment. Prototyp času a počasí prošel testy; plná fyzika, škody a duplicity ještě nejsou ověřeny."
     },
     {
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Závody, Time Trial, Cops & Robbers i VIP konvoj prošly testy dvou klientů se serverem; skutečné hraní čeká na ověření."
+      "detail": "VIP konvoj, Cops & Robbers, Time Trial a závody jsou v interní integraci; hostitelský prototyp zombie vln prošel regresí. Sdílený NPC boj zatím není podporovaný."
     },
     {
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Výchozí a individuální oprávnění prošla síťovým testem; bezpečné akce traineru zkompilovány na obou platformách."
+      "detail": "Hostitelská oprávnění a F4 prošly síťovou regresí. Prototyp správy hráčů prošel testem odebrání z LAN relace; integrace pokračuje."
     },
     {
       "id": "social",
       "title": "LAN chat, party a statistiky",
       "state": "working",
-      "detail": "Server chatu, pozvánek a statistik je v interní integraci. Obě nativní rozhraní prošla síťovými testy a kompilací; živé ovládání zbývá."
+      "detail": "F10 chat, pozvánky a statistiky jsou v interní integraci; skutečné síťové testy prošly na dvou klientech. Živé ovládání zbývá."
     },
     {
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Pracovní aktivity prošly 24 testy samostatného modulu, garáže se prověřují. Zombie vlny mají hostitelský prototyp; plný společný režim a další aktivity zatím nejsou hotové."
+      "detail": "Pracovní aktivity a garáže prošly samostatnými testy; skutečné checkpointové taxi je v síťovém prototypu. Byty, kooperativní aktivity a další režimy se ověřují."
     },
     {
       "id": "reports",
@@ -63,11 +63,16 @@
     {
       "id": "release",
       "title": "Finální vydání 1.0",
-      "state": "pending",
-      "detail": "Žádná další mezivydání. Finální verze až po dokončení zadání a ověření skutečného hraní."
+      "state": "working",
+      "detail": "Právě běží interní sestavení, nikoli vydání. Žádné další mezivydání; finální 1.0 až po kompletním ověření."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T22:40:40.199Z",
+      "title": "Druhá integrace a interní sestavení",
+      "detail": "Úspěšné Go, 9 C++ a 15 skutečných UDP testů. CI sestavuje obě platformy bez publikace nového vydání."
+    },
     {
       "time": "2026-12-25T22:34:19.978Z",
       "title": "Společná interní integrace prošla testy",
