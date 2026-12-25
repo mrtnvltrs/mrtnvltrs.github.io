@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-25T22:14:00Z",
+  "version": "1.0",
+  "releaseState": "Ve vývoji",
+  "latestRelease": "RC5.1",
+  "summary": "Interní verze 1.0 spojuje základ kooperace, opravy stability a nové minihry. Dílčí kompilace a síťové testy prošly; kompletní živé hraní a zbývající funkce ještě nejsou hotové.",
+  "milestones": [
+    {
+      "id": "stability",
+      "title": "Stabilita Mac / Windows",
+      "state": "tested",
+      "detail": "Cílené kandidátní opravy dvou pádů prošly kompilací a regresními testy. Čeká skutečné hraní a opakované připojení."
+    },
+    {
+      "id": "launcher",
+      "title": "Windows a Mac launcher",
+      "state": "tested",
+      "detail": "Obě aplikace zkompilovány; opravené ovládání Windows prošlo 15 testy. Zbývá ověřit skutečné rozhraní."
+    },
+    {
+      "id": "story",
+      "title": "Příběhový co-op",
+      "state": "working",
+      "detail": "Hostitelský průběh, příběhoví aktéři, NPC ve vozidlech a vybrané interakce jsou v testování. Celá kampaň ani ukládání ještě nejsou ověřeny."
+    },
+    {
+      "id": "world",
+      "title": "Hráči a herní svět",
+      "state": "working",
+      "detail": "Synchronizace hráčů, vozidel a některých NPC je vyvíjena; kompletní fyzika, škody a policejní systém zbývají."
+    },
+    {
+      "id": "minigames",
+      "title": "F3 minihry",
+      "state": "working",
+      "detail": "Závody, checkpointy a Time Trial prošly síťovými testy; další režimy se doplňují."
+    },
+    {
+      "id": "host",
+      "title": "Hostitelská oprávnění a F4 trainer",
+      "state": "tested",
+      "detail": "Výchozí a individuální oprávnění prošla síťovým testem; bezpečné akce traineru zkompilovány na obou platformách."
+    },
+    {
+      "id": "social",
+      "title": "LAN chat, party a statistiky",
+      "state": "working",
+      "detail": "Serverový chat a pozvánky jsou připravené ke kontrole a integraci; herní rozhraní vzniká."
+    },
+    {
+      "id": "online",
+      "title": "Rozšířené online režimy",
+      "state": "pending",
+      "detail": "Další týmové aktivity, práce, heisty, garáže, byty, voice chat a další funkce čekají na implementaci a testy."
+    },
+    {
+      "id": "reports",
+      "title": "Automatická hlášení chyb",
+      "state": "tested",
+      "detail": "Anonymizované fronty na obou platformách prošly simulovanými testy. Živé nahrávání je nutné ověřit po autorizaci."
+    },
+    {
+      "id": "release",
+      "title": "Finální vydání 1.0",
+      "state": "pending",
+      "detail": "Žádná další mezivydání. Finální verze až po dokončení zadání a ověření skutečného hraní."
+    }
+  ],
+  "updates": [
+    {
+      "time": "2026-12-25T22:11:00Z",
+      "title": "Time Trial a příběhová interakce",
+      "detail": "Nové funkce prošly společnými lokálními síťovými testy a kompilací nativních adaptérů."
+    },
+    {
+      "time": "2026-12-25T21:59:00Z",
+      "title": "Opravy launcheru a oprávnění hostitele",
+      "detail": "Opravené ovládání, testy serverových oprávnění a diagnostika na obou platformách."
+    },
+    {
+      "time": "2026-12-25T21:32:00Z",
+      "title": "RC5.1 vydána",
+      "detail": "Poslední mezivydání. Další vydání bude až finální verze 1.0."
+    }
+  ]
+}
