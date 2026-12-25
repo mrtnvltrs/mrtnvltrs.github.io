@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:58:39.506Z",
+  "updatedAt": "2026-12-25T23:08:16.088Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "První kompletní interní CI skončilo úspěšně na Macu i Windows. Nová integrovaná sada s taxi, hostitelskými zombie vlnami, správou hráčů a dalšími scénáři kampaně prošla 28 testy a právě se sestavuje.",
+  "summary": "Další interní kandidát prošel 39 C++ a síťovými scénáři včetně kompatibility starších klientů. Aktuální Windows sestavení vytvořilo instalátor; připravuje se izolované skutečné hraní Mac–Windows.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Aktuální interní integrace rozpoznává 33 příběhových kandidátů. Nový katalog 85 kandidátů prošel síťovými testy včetně kompatibility; skutečná hratelnost a savy nejsou potvrzené."
+      "detail": "Aktuální interní integrace rozpoznává 33 příběhových kandidátů. Nová testovaná sada s katalogem 85 a diagnostikou izolace pozic prošla kompatibilitou. Celá kampaň a skutečné savy ještě nejsou ověřeny."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Pohyblivá doprava je vypnutý experiment. Prototyp času a počasí i oprava zastaralého pohybu prošly testy; plná fyzika, škody a duplicity nejsou ověřeny."
+      "detail": "Pohyblivá doprava je vypnutý experiment. Oprava zastaralého pohybu, pozorování hledanosti a času/počasí prošly síťovými testy v další sadě. Fyzika a policejní AI nejsou plně synchronizovány."
     },
     {
       "id": "minigames",
@@ -45,14 +45,14 @@
     {
       "id": "social",
       "title": "LAN chat, party a statistiky",
-      "state": "working",
-      "detail": "F10 chat, pozvánky a statistiky jsou v interní integraci; skutečné síťové testy prošly na dvou klientech. Živé ovládání zbývá."
+      "state": "tested",
+      "detail": "Herní F10 chat, explicitní pozvánky a statistiky jsou v interní integraci; skutečné síťové testy dvou klientů a první kompletní Mac/Windows CI prošly. Živé ovládání zbývá."
     },
     {
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Taxi i nákladní checkpointové aktivity prošly skutečnými síťovými testy jako dílčí prototypy. Garáže, byty a kooperativní aktivity mají prověřenou serverovou logiku; skutečné herní efekty zbývají."
+      "detail": "Taxi v interní integraci, nákladní checkpointy v nové testované sadě. Garáže, byty a kooperativní režimy mají prověřené serverové modely; skutečné herní efekty zbývají."
     },
     {
       "id": "reports",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "První interní CI Mac i Windows úspěšná; další kandidát se právě sestavuje. Žádné mezivydání ani finální 1.0, dokud není kompletní živé ověření."
+      "detail": "První interní CI obou platforem úspěšná; další Windows instalátor vytvořen, čeká dokončení aktuálního Mac CI. Skutečné hraní se připravuje."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T23:08:16.088Z",
+      "title": "Další kandidát prošel 39 testovacími scénáři",
+      "detail": "12 čistých C++, 23 skutečných UDP a 4 kompatibilitní scénáře. Interní CI a příprava živého ověření pokračují."
+    },
     {
       "time": "2026-12-25T22:58:39.506Z",
       "title": "První kompletní interní CI úspěšná",
