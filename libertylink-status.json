@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T22:22:40.159Z",
+  "updatedAt": "2026-12-25T22:28:11.612Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Přibyly Cops & Robbers, serverový chat, pozvánky a statistiky. Dílčí kompilace a skutečné lokální síťové testy prošly. Kompletní živá hra, ukládání a další funkce stále vyžadují vývoj a ověření.",
+  "summary": "Nově prošly testy také VIP konvoj a prototyp synchronizace filmové kamery. Nativní LAN chat funguje ve skutečném lokálním síťovém testu; integrace a ověření kompletní kampaně pokračují.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Hostitelský průběh, příběhoví aktéři, NPC ve vozidlech a vybrané interakce se testují. Filmové scény a izolace hostových pozic se doplňují; celá kampaň není ověřena."
+      "detail": "Dílčí příběhové interakce a prototyp synchronizace filmové kamery prošly síťovými testy a kompilací obou adaptérů. Celá kampaň a ukládání nejsou ověřeny."
     },
     {
       "id": "world",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Závody, Time Trial a Cops & Robbers prošly testy dvou klientů se serverem; skutečné hraní čeká na ověření."
+      "detail": "Závody, Time Trial, Cops & Robbers i VIP konvoj prošly testy dvou klientů se serverem; skutečné hraní čeká na ověření."
     },
     {
       "id": "host",
@@ -46,13 +46,13 @@
       "id": "social",
       "title": "LAN chat, party a statistiky",
       "state": "working",
-      "detail": "Serverový chat, pozvánky a statistiky prošly testy; dva nativní klienti si předali chat. Integrace uživatelského rozhraní pokračuje."
+      "detail": "Dva nativní klienti se skutečným serverem ověřili chat. Serverové pozvánky a statistiky prošly testy; klientské rozhraní se dokončuje."
     },
     {
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Další režim ochrany konvoje se vyvíjí. Práce, heisty, garáže, byty, voice chat a další funkce čekají na implementaci a testy."
+      "detail": "Pracovní aktivity, garáže a další režimy se připravují. Rozšíření herního světa a kompletní hraní čekají na ověření."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-25T22:28:11.612Z",
+      "title": "VIP konvoj, nativní chat a filmová kamera",
+      "detail": "Obě platformy kompilují, dílčí síťové testy prošly. Kompletní podpora kampaně a živého hraní stále není potvrzena."
+    },
     {
       "time": "2026-12-25T22:22:40.159Z",
       "title": "Cops & Robbers a LAN komunikace",
