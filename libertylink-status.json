@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:42:31.265Z",
+  "updatedAt": "2026-12-26T16:49:41.794Z",
   "version": "1.0",
-  "releaseState": "Příprava veřejného prerelease",
-  "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Připravujeme veřejnou testovací verzi po sjednocení zdrojů a ověření odpovídajících sestavení Mac a Windows. Společný vývojový zdroj zatím prošel 285 testy; samostatná QA větev ověřila dvojici interních balíčků. Prerelease ještě nebyl zveřejněn a plná příběhová kooperace ani veřejná Community hra nejsou ověřené.",
+  "releaseState": "Preview 2 vydán; novější společný prerelease v přípravě",
+  "latestRelease": "Community Preview 2 (experimentální)",
+  "summary": "Tomáš zveřejnil Community Preview 2 z dřívější spárované QA revize. Novější soukromý integrovaný zdroj prošel 293 testy a čeká na spojení s odpovídajícími sestaveními pro Windows a Mac. Preview 2 neobsahuje všechny novější opravy, plné příběhové co-op ani veřejné Community hraní nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T16:49:41.794Z",
+      "title": "Preview 2 zveřejněn; novější společný zdroj má 293 testů",
+      "detail": "Dřívější odpovídající Windows/Mac QA dvojice je dostupná jako experimentální vydání. Novější opravy včetně barev a znečištění zaparkovaných vozidel, počátečních příběhových herních objektů a životního cyklu Zombie jsou zatím pouze v ověřeném zdroji, nikoli v Preview 2."
+    },
     {
       "time": "2026-12-26T16:42:31.265Z",
       "title": "Veřejný prerelease v přípravě",
