@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T01:57:35.203Z",
+  "updatedAt": "2026-12-26T02:30:45.323Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Pokračuje společný místní vývoj: opravy reconnectu, ukončené mise, zombie vlny a zastaralé filmové kamery prošly cílenými regresními testy. Community a soukromé LAN/story zůstávají oddělené; pro Community se připravuje vlastní herní transport. Finální hraní stále čeká na ověření.",
+  "summary": "Příprava 1.0 pokračuje. Dva místní testovací Mac klienti úspěšně komunikovali s odděleným Community transportem; nejde o připojení do skutečné GTA hry. Windows testovací sestavení prošlo izolovanou CI. Celá kampaň, Community gameplay a izolace savů stále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Taxi a nákladní checkpointy mají testované integrované části. Garáže, byty a další aktivity čekají na ověření herních efektů. Community má samostatný základ účtů a testované rozhraní; vlastní autentizovaný herní transport se teprve připravuje."
+      "detail": "Community má oddělený testovací TLS transport a úspěšnou místní komunikaci dvou testovacích klientů na Macu. Garáže, byty a další aktivity stále čekají na skutečné herní efekty a bezpečnou izolaci savů."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T02:30:45.323Z",
+      "title": "Community testovací transport a klient macOS",
+      "detail": "Dva místní Swift klienti úspěšně připojení a reconnect se syntetickým issuerem. Izolovaná Windows CI ověřila testovací sestavení. Skutečné hraní ani účty nejsou součástí tohoto testu."
+    },
     {
       "time": "2026-12-26T01:57:35.203Z",
       "title": "Filmová kamera a příprava Community transportu",
