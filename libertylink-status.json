@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:42:32.647Z",
+  "updatedAt": "2026-12-26T13:58:32.068Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější spojený zdrojový kandidát prošel 258 testovacími scénáři: 203 Go, 32 samostatných C++ a 23 skutečných místních síťových testů. Přibyly opravy ukončení závodů a ověřování přiblížení obou hráčů v Cops & Robbers. Webový účet má připravenou správu relací i hesla a 234 simulovaných kontrol. Veřejné přihlášení a úplná hratelnost ještě nejsou ověřené.",
+  "summary": "Nejnovější spojený zdrojový kandidát prošel 264 testovacími scénáři: 203 Go, 35 samostatných C++ a 26 skutečných místních síťových testů. Opravené F10 zachovává připojení a oprávnění, F3 odděluje navigaci od akcí, VIP kontroluje čerstvé průjezdy a zombie vlny neobnovují ukončený stav. Úplná hratelnost a veřejné přihlášení stále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Offline zombie výzva, skutečně pozorované sedadlo taxi, ukončení a opakování závodů i oboustranné ověření blízkosti v Cops & Robbers prošly dílčími testy. Skutečné hraní, NPC taxi a všechny fyzické online účinky zůstávají neověřené."
+      "detail": "Dílčí testy taxi, závodů, Cops & Robbers, VIP konvoje a zombie vln prošly; navigace F3 nespouští nechtěné akce. Skutečné hraní a úplné fyzické online účinky zůstávají neověřené."
     },
     {
       "id": "host",
@@ -46,7 +46,7 @@
       "id": "social",
       "title": "LAN chat, party a statistiky",
       "state": "tested",
-      "detail": "Herní F10 chat, explicitní pozvánky a statistiky jsou v interní integraci; skutečné síťové testy dvou klientů a první kompletní Mac/Windows CI prošly. Živé ovládání zbývá."
+      "detail": "F10, LAN chat, pozvánky a statistiky jsou v interní integraci; nový místní síťový test potvrzuje zachování připojení a oprávnění při práci s menu. Živé herní ovládání zbývá."
     },
     {
       "id": "online",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T13:58:32.068Z",
+      "title": "F10, VIP a zombie: 264 testů",
+      "detail": "203 Go, 35 samostatných C++ a 26 místních UDP scénářů prošlo. Opravené zachování připojení v F10, navigace v F3, čerstvost VIP průjezdu a ukončování zombie vln. Nový kandidát zatím nebyl ověřený ve hře."
+    },
     {
       "time": "2026-12-26T13:42:32.647Z",
       "title": "Závody, Cops & Robbers a webový účet",
