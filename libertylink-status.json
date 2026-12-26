@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:04:41.788Z",
+  "updatedAt": "2026-12-26T16:21:39.004Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Integrovaný zdroj prošel 281 testy. Opravené zotavení animací spoluhráče, mapové značky F3 a přijímání aktuálního pozorovaného stavu po přechodu scény či připojení. Skutečné společné hraní, izolace savů a úplné ověření všech funkcí nadále zbývá.",
+  "summary": "Integrovaný zdroj prošel 285 testy. Opravené ověření obsazení sedadel, opětovné nastupování a platnost stavu při Cops. Samostatná QA větev ověřila odpovídající Windows a Mac balíčky. Skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T16:21:39.004Z",
+      "title": "Společná integrace vozidel a Cops: 285 scénářů",
+      "detail": "210 Go, 43 samostatných C++ a 32 skutečných místních UDP testů prošlo, včetně ověření čerstvého stavu řidiče a hráče. Oddělená QA větev ověřila interní balíčky obou platforem; žádné herní vydání."
+    },
     {
       "time": "2026-12-26T16:04:41.788Z",
       "title": "Společná integrace animací, misí a F3: 281 scénářů",
