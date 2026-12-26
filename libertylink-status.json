@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T04:02:07.488Z",
+  "updatedAt": "2026-12-26T04:39:20.306Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Příprava finální 1.0 pokračuje. Další oddělená interní CI všech pěti úloh prošla; testovací klienti ověřili výměnu identity hráče při opětovném připojení. Skutečné herní připojení, izolace savů a úplný příběh zbývají.",
+  "summary": "Příprava finální 1.0 pokračuje. Nová sada Windows a Mac launcherů, oprava potvrzování oprávnění a testovací Community operace prošly dílčími kontrolami. Skutečné společné hraní, izolace savů a úplný příběh zbývají.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Moderní Windows launcher, nativní balíček a interní propojení obou prošly CI; macOS prošel kontrolou nativního adaptéru a launcheru. Živé ovládání a kompletní propojení hry se stále musí ověřit."
+      "detail": "Moderní server-first Windows a Mac launchery mají úspěšné sestavení a statické kontroly; skutečné ovládání a kompletní propojení hry se ještě musí ověřit."
     },
     {
       "id": "story",
@@ -40,7 +40,7 @@
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Hostitelské odebrání hráče je součástí aktuální interní integrace. Hostitelem povolený peer-visible avatar i odvolání práv prošly testy; lokální změna postavy zůstává neověřená."
+      "detail": "Zpožděný síťový paket mohl přepsat oprávnění hostitele. Cílená oprava prošla skutečnými místními síťovými testy staršího i novějšího protokolu. Herní účinky traineru a změna postavy zůstávají neověřené."
     },
     {
       "id": "social",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Testovací transport a IPC ověřily výměnu generace hráče, bezpečné odmítnutí zastaralých zpráv a opravu neoprávněného prodlužování relace. Skutečné herní efekty, izolace savů a produkční vstup zůstávají nedokončené."
+      "detail": "Windows i Mac mají oddělené testovací klienty komunitních operací. Ověřené jsou typované požadavky, opětovné připojení a odmítnutí chybných zpráv. Skutečné efekty, ukládání a produkční herní vstup ještě ne."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T04:39:20.306Z",
+      "title": "Opravy oprávnění, Mac IPC a server-first launcher",
+      "detail": "Windows, Tauri a síťové testy prošly; opravený Mac test následně uspěl. Lokální regrese zpožděných oprávnění i testovací komunitní klient prošly. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T04:02:07.488Z",
       "title": "Další interní CI a generace hráčů ověřeny",
