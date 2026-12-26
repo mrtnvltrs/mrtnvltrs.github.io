@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T15:24:30.211Z",
+  "updatedAt": "2026-12-26T15:50:37.704Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější integrovaný zdroj prošel 277 scénáři. Samostatná QA větev ověřila také skutečné okno Windows launcheru a životní cyklus Windows procesů. Mac kontrola má ještě nevyřešenou statickou regresi. Skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
+  "summary": "Nejnovější integrovaný zdroj prošel 277 scénáři. Samostatná oprava mapových značek F3 prošla testy obou nativních adaptérů a místního UDP. Pokračuje integrace animací a přechodů misí; skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T15:50:37.704Z",
+      "title": "Ochrana značek miniher F3",
+      "detail": "Značky se upravují či odstraňují pouze po kontrole očekávané identity. Samostatné testy obou platforem a místního UDP prošly; herní funkčnost zatím neověřena."
+    },
     {
       "time": "2026-12-26T15:24:30.211Z",
       "title": "Skutečné okno Windows launcheru ověřeno",
