@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T12:44:25.185Z",
+  "updatedAt": "2026-12-26T12:54:59.665Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Soukromý nativní Mac build je sestaven. Windows základní launcher a server byly také sestaveny a všech osm testů moderního rozhraní prošlo. Pokračuje příprava společného webového účtu a online funkcí, veřejný účet zatím nemá ověřený server. Úplné hraní a izolace savů stále čekají na ověření.",
+  "summary": "Oba projectové weby mají sjednocený GTA IV vzhled. Dalších 147 serverových regresních testů a tři místní síťové scénáře prošly; připravuje se rozšíření traineru a offline zombie výzvy. Veřejný účet zatím není aktivní. Skutečné společné hraní a úplné ověření všech funkcí stále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Ověřené výsledky misí, viditelnost aktérů a cílů, přechody, sedadla a odmítnutí zastaralých zpráv prošly místními síťovými testy. Celá kampaň a uložení skutečného postupu nejsou ověřené."
+      "detail": "Ověření kandidáta mise a revize filmové kamery prošlo 147 serverovými regresními testy a třemi skutečnými místními síťovými scénáři. Celá kampaň a uložení skutečného postupu nejsou ověřené."
     },
     {
       "id": "world",
@@ -34,13 +34,13 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Místní i síťové testy nabídky F3, značek, party a vybraných režimů prošly. Kompletní herní účinky všech miniher se ještě musí ověřit."
+      "detail": "Offline zombie challenge má tři skutečné vlny, časový limit a ověření dokončení. Její logika a kompilace obou platforem prošly; skutečná hra a úplné síťové účinky miniher nejsou ověřené."
     },
     {
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Pravidla oprávnění hostitele a vybrané akce traineru mají úspěšné dílčí testy na obou platformách. Herní účinky traineru a skutečná změna vlastní postavy zůstávají neověřené."
+      "detail": "Oprávnění hostitele a vybrané akce traineru mají úspěšné dílčí testy. Nové ovládání barev vlastního vozidla prošlo kompilací obou platforem a testy ověření výsledku; hraní a změna vlastní postavy zbývají."
     },
     {
       "id": "social",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Web obsahuje formulář účtu a seznam serverů; oba launchery mají testovací klienty komunitních operací. Veřejný účet zatím není aktivní, protože chybí ověřený HTTPS server. Společná identita, herní vstup a online efekty čekají na integrační ověření."
+      "detail": "Webový formulář účtu a seznam serverů respektují stejný kontrakt jako launcher; 110 simulovaných kontrol prošlo. Veřejný endpoint zatím není připojen a přihlášení zůstává uzavřené. Skutečné online hraní a sdílený účet čekají na integrační ověření."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T12:54:59.665Z",
+      "title": "Nový vzhled webů a další herní regrese",
+      "detail": "Oba weby mají sjednocenou grafiku z Lovable a živý stav byl ověřen. 147 serverových testů, tři místní síťové scénáře a 110 simulovaných kontrol účtu prošly. Připraveny nové offline funkce traineru a zombie výzva; integrace a skutečné hraní pokračují. Žádné nové vydání."
+    },
     {
       "time": "2026-12-26T12:44:25.185Z",
       "title": "Moderní Windows rozhraní: 8/8 testů",
