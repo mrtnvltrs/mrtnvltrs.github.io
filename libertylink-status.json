@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T03:35:26.826Z",
+  "updatedAt": "2026-12-26T04:02:07.488Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Příprava finální 1.0 pokračuje. Samostatný experimentální Community Preview má úspěšná sestavení pro obě platformy, nikoli ověřené herní připojení. Další místní kontrola sjednotila testovací profily a IPC; skutečné hraní, izolace savů a úplný příběh zbývají.",
+  "summary": "Příprava finální 1.0 pokračuje. Další oddělená interní CI všech pěti úloh prošla; testovací klienti ověřili výměnu identity hráče při opětovném připojení. Skutečné herní připojení, izolace savů a úplný příběh zbývají.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "První interní sestavení obou launcherů a Windows instalátoru úspěšně dokončeno. Živé ovládání a kompletní propojení hry se stále musí ověřit."
+      "detail": "Moderní Windows launcher, nativní balíček a interní propojení obou prošly CI; macOS prošel kontrolou nativního adaptéru a launcheru. Živé ovládání a kompletní propojení hry se stále musí ověřit."
     },
     {
       "id": "story",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Community má testované připojení, IPC, profilové a serverové modely aktivit a majetku. Skutečné herní efekty, ověřená izolace savů a produkční vstup zůstávají nedokončené."
+      "detail": "Testovací transport a IPC ověřily výměnu generace hráče, bezpečné odmítnutí zastaralých zpráv a opravu neoprávněného prodlužování relace. Skutečné herní efekty, izolace savů a produkční vstup zůstávají nedokončené."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T04:02:07.488Z",
+      "title": "Další interní CI a generace hráčů ověřeny",
+      "detail": "Všech pět úloh nového interního sestavení prošlo. Místní Mac testy ověřily dva klienty, opětovné připojení a 15 neplatných zpráv. Nejde o nové vydání ani důkaz funkčního hraní."
+    },
     {
       "time": "2026-12-26T03:35:26.826Z",
       "title": "Experimentální Community Preview a další integrace",
