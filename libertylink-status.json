@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:32:51.737Z",
+  "updatedAt": "2026-12-26T13:42:32.647Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější soukromý integrovaný zdrojový kandidát prošel 236 testovacími scénáři: 183 Go, 31 samostatných C++ a 22 místních síťových testů. Přibylo oboustranné ověření cestujícího v taxi a oprava rychlé změny mise. Samostatná spolupracující větev prošla skutečným Windows a Mac sestavením. Společný ověřený herní balíček a živé hraní stále zbývají.",
+  "summary": "Nejnovější spojený zdrojový kandidát prošel 258 testovacími scénáři: 203 Go, 32 samostatných C++ a 23 skutečných místních síťových testů. Přibyly opravy ukončení závodů a ověřování přiblížení obou hráčů v Cops & Robbers. Webový účet má připravenou správu relací i hesla a 234 simulovaných kontrol. Veřejné přihlášení a úplná hratelnost ještě nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Offline zombie výzva, Cops & Robbers a taxi s oboustranným potvrzením skutečného sedadla/vystoupení druhého hráče prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní, NPC taxi a úplné online účinky všech miniher se ještě musí ověřit."
+      "detail": "Offline zombie výzva, skutečně pozorované sedadlo taxi, ukončení a opakování závodů i oboustranné ověření blízkosti v Cops & Robbers prošly dílčími testy. Skutečné hraní, NPC taxi a všechny fyzické online účinky zůstávají neověřené."
     },
     {
       "id": "host",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Webový formulář účtu a seznam serverů respektují stejný kontrakt jako launcher; 110 simulovaných kontrol prošlo. Veřejný endpoint zatím není připojen a přihlášení zůstává uzavřené. Skutečné online hraní a sdílený účet čekají na integrační ověření."
+      "detail": "Webový formulář, správa hesla, odhlášení všech relací, preference aktivity a seznam serverů respektují ověřovací kontrakt launcherů; 234 simulovaných kontrol prošlo. Veřejný endpoint ještě není připojen, přihlášení zůstává uzavřené. Skutečné online hraní a sdílený účet čekají na integrační ověření."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T13:42:32.647Z",
+      "title": "Závody, Cops & Robbers a webový účet",
+      "detail": "203 Go, 32 samostatných C++ a 23 místních UDP scénářů prošlo. Opravené ukončení závodů a zachycení obou čerstvých účastníků Cops & Robbers. Webový účet má připravenou správu hesla a relací, ověřenou 234 simulovanými kontrolami. Veřejný účet i úplné hraní jsou zatím neověřené."
+    },
     {
       "time": "2026-12-26T13:32:51.737Z",
       "title": "Příběh, taxi a izolace savů: 236 testovacích scénářů",
