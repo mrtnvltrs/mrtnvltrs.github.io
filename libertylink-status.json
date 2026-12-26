@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T14:14:01.576Z",
+  "updatedAt": "2026-12-26T14:17:26.602Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější ověřený soukromý kandidát prošel 264 zdrojovými a místními síťovými scénáři. Nové nativní sestavení pro Apple Silicon i samostatný launcher prošly kompilací. Dva izolované offline starty vykreslovaly po 90 sekund bez pádu. Úplná hratelnost, shodné Windows sestavení a veřejné online přihlášení stále čekají na ověření.",
+  "summary": "Nejnovější zdroj prošel 266 testovacími scénáři. Přibyla ochrana F3 při rychlých změnách nastavení miniher. Předchozí shodně sestavený soukromý Mac kandidát prošel třemi izolovanými offline starty včetně načtení čistého příběhu a 121 sekund bez pádu. Úplná hratelnost, shodné Windows sestavení a veřejné online přihlášení stále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Nové nativní sestavení pro Apple Silicon prošlo propojením a kontrolou podpisu. Dva oddělené offline starty vykreslovaly v Metal po 90 sekund bez pádu. Shodné Windows sestavení a skutečné společné hraní nejsou zatím ověřené."
+      "detail": "Nativní Mac sestavení prošlo propojením a kontrolou podpisu. Tři oddělené offline starty včetně načtení čistého příběhu prošly bez pádu. Nejnovější zdrojová změna teprve čeká na opětovné nativní sestavení a společné hraní."
     },
     {
       "id": "launcher",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Dílčí testy taxi, závodů, Cops & Robbers, VIP konvoje a zombie vln prošly; navigace F3 nespouští nechtěné akce. Skutečné hraní a úplné fyzické online účinky zůstávají neověřené."
+      "detail": "Dílčí testy taxi, závodů, Cops & Robbers, VIP konvoje a zombie vln prošly; F3 navigace nespouští nechtěné akce a rychlá změna nastavení nepřepisuje nepotvrzenou volbu. Skutečné hraní a úplné fyzické online účinky zůstávají neověřené."
     },
     {
       "id": "host",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T14:17:26.602Z",
+      "title": "Čistý start příběhu a F3: 266 scénářů",
+      "detail": "Izolovaný Mac test zaznamenal dokončení načítání a 121 sekund bez pádu. Nová zdrojová ochrana nastavení F3 prošla regresí. Úplný průchod misí, mody a společné hraní ještě nejsou prokázané."
+    },
     {
       "time": "2026-12-26T14:14:01.576Z",
       "title": "Nativní Mac sestavení a izolované starty",
