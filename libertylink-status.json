@@ -1,46 +1,46 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T04:39:20.306Z",
+  "updatedAt": "2026-12-26T12:06:39.186Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Příprava finální 1.0 pokračuje. Nová sada Windows a Mac launcherů, oprava potvrzování oprávnění a testovací Community operace prošly dílčími kontrolami. Skutečné společné hraní, izolace savů a úplný příběh zbývají.",
+  "summary": "Finální 1.0 je ve vývoji. Obě nativní části a launcher Windows se zkompilovaly; 20 samostatných a 12 místních síťových integračních testů prošlo. Kompletní společné hraní, skutečné savy a všechny herní režimy zůstávají neověřené.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Cílené opravy prošly sestavením a regresními testy obou platforem. Izolovaný nativní Mac proces běžel 36 minut bez zaznamenaného pádu; ovládání a síťové hraní ještě nejsou ověřeny."
+      "detail": "Obě nativní části se zkompilovaly; prošlo 20 samostatných a 12 síťových integračních testů. Stabilita při skutečném hraní na obou systémech zatím nebyla potvrzena."
     },
     {
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Moderní server-first Windows a Mac launchery mají úspěšné sestavení a statické kontroly; skutečné ovládání a kompletní propojení hry se ještě musí ověřit."
+      "detail": "Moderní launchery prošly dílčími kontrolami a Windows sestavením. Kontrola přípravy hostitelské zálohy a hostovského profilu prošla simulovaným testem; skutečné ovládání a herní izolace zbývají."
     },
     {
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Opravy seat mapy, aktérů, ukončené mise i zastaralé filmové kamery při změně mise prošly místními síťovými testy. Celá kampaň a skutečné ovládání kamery zatím nejsou ověřené."
+      "detail": "Ověřené výsledky misí, viditelnost aktérů a cílů, přechody, sedadla a odmítnutí zastaralých zpráv prošly místními síťovými testy. Celá kampaň a uložení skutečného postupu nejsou ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Pohyblivá doprava je vypnutý experiment. Oprava zastaralého pohybu, pozorování hledanosti a času/počasí prošly síťovými testy v další sadě. Fyzika a policejní AI nejsou plně synchronizovány."
+      "detail": "Míření, pohyb, značky hráčů, čas a počasí prošly cílenými testy synchronizace. Úplná synchronizace NPC, dopravy, fyziky a policie není dokončena ani ověřena hraním."
     },
     {
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Oprava opětovného spuštění stejné zombie vlny po výpadku prošla regresí. Závody, Time Trial a další režimy mají dílčí místní testy; živé společné hraní zbývá."
+      "detail": "Místní i síťové testy nabídky F3, značek, party a vybraných režimů prošly. Kompletní herní účinky všech miniher se ještě musí ověřit."
     },
     {
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Zpožděný síťový paket mohl přepsat oprávnění hostitele. Cílená oprava prošla skutečnými místními síťovými testy staršího i novějšího protokolu. Herní účinky traineru a změna postavy zůstávají neověřené."
+      "detail": "Pravidla oprávnění hostitele a vybrané akce traineru mají úspěšné dílčí testy na obou platformách. Herní účinky traineru a skutečná změna vlastní postavy zůstávají neověřené."
     },
     {
       "id": "social",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Samostatné experimentální sestavení Community Preview 1 bylo publikované; nejde o finální 1.0 ani akceptaci kompletního multiplayeru. Finální verze čeká na úplné sjednocení, sestavení a herní ověření."
+      "detail": "Finální 1.0 není vydaná. Přibyly sjednocené regresní testy a kontrola přípravy záloh. Před vydáním zbývá úplné sestavení a skutečné ověření všech požadovaných funkcí na Macu i Windows."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T12:06:39.186Z",
+      "title": "Dílčí testy synchronizace a kontrola savů",
+      "detail": "Obě nativní části se zkompilovaly a 20 samostatných a 12 místních síťových testů prošlo. Příprava Windows zálohy prošla simulací; skutečné hraní a izolace savů zatím ověřeny nejsou. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T04:39:20.306Z",
       "title": "Opravy oprávnění, Mac IPC a server-first launcher",
@@ -162,11 +167,6 @@
       "time": "2026-12-25T21:59:00Z",
       "title": "Opravy launcheru a oprávnění hostitele",
       "detail": "Opravené ovládání, testy serverových oprávnění a diagnostika na obou platformách."
-    },
-    {
-      "time": "2026-12-25T21:32:00Z",
-      "title": "RC5.1 vydána",
-      "detail": "Poslední mezivydání. Další vydání bude až finální verze 1.0."
     }
   ]
 }
