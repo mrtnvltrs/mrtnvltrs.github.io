@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T14:17:26.602Z",
+  "updatedAt": "2026-12-26T14:37:29.149Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější zdroj prošel 266 testovacími scénáři. Přibyla ochrana F3 při rychlých změnách nastavení miniher. Předchozí shodně sestavený soukromý Mac kandidát prošel třemi izolovanými offline starty včetně načtení čistého příběhu a 121 sekund bez pádu. Úplná hratelnost, shodné Windows sestavení a veřejné online přihlášení stále čekají na ověření.",
+  "summary": "Nejnovější integrovaný zdroj prošel 270 zdrojovými a místními síťovými scénáři. F10 zobrazuje stav příběhové ochrany hosta a změna vzhledu spoluhráče bezpečněji zachovává původní model a obsazení vozidla. Předchozí izolované Mac sestavení prošlo třemi starty bez pádu; nejnovější změny a úplné hraní ještě nejsou ověřené ve hře.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Rychlé ukončení a opakování mise, skutečně pozorované kontrolní body, kamera, cíl a odchod pasažérů jsou v interním zdroji omezeny na aktuální pokus. Kombinované regrese a síťové testy prošly. Kompletní průchod kampaní a skutečné ukládání postupu zatím nejsou ověřené."
+      "detail": "Dílčí testy rychlé změny mise, trasy, kamery a herních cílů prošly. F10 zobrazuje, zda příběhová ochrana hosta skutečně běží. Samotný stav ochrany neprokazuje izolaci uložených pozic. Úplný průchod kampaní a ukládání postupu zatím nejsou ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Míření, pohyb, značky hráčů, čas a počasí prošly cílenými testy synchronizace. Úplná synchronizace NPC, dopravy, fyziky a policie není dokončena ani ověřena hraním."
+      "detail": "Míření, pohyb, značky, počasí a výměna modelu spoluhráče prošly dílčími testy. Nová výměna modelu vyžaduje ověřený nový model a uvolněné sedadlo. Úplná synchronizace NPC, dopravy, fyziky, policie a skutečná změna vlastní postavy zůstávají neověřené."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T14:37:29.149Z",
+      "title": "Bezpečnější model spoluhráče a F10: 270 scénářů",
+      "detail": "39 samostatných C++ a 28 místních UDP testů prošlo spolu s 203 nezměněnými Go případy. Opravená výměna vzhledu spoluhráče a stav příběhové ochrany. Skutečné hraní a izolace savů stále čekají na ověření."
+    },
     {
       "time": "2026-12-26T14:17:26.602Z",
       "title": "Čistý start příběhu a F3: 266 scénářů",
