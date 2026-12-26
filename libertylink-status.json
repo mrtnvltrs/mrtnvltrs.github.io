@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T14:49:59.053Z",
+  "updatedAt": "2026-12-26T15:09:33.249Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější integrovaný zdroj prošel 270 zdrojovými a místními síťovými scénáři. F10 stav ochrany a bezpečnější výměna modelu spoluhráče prošly dílčími testy. Samostatná spolupracující QA větev prošla šesti kontrolami, včetně skutečných Windows a Mac sestavení. Ještě neověřila totožnou nejnovější integraci ani hraní GTA.",
+  "summary": "Nejnovější integrovaný zdroj prošel 277 testovacími scénáři. Přibylo bezpečnější odstraňování synchronizovaných aut a postav i ochrana proti opožděným výsledkům mise. Samostatná QA větev prošla Windows a Mac sestavením. Skutečné společné hraní a ověření všech požadovaných funkcí stále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Dílčí testy rychlé změny mise, trasy, kamery a herních cílů prošly. F10 zobrazuje, zda příběhová ochrana hosta skutečně běží. Samotný stav ochrany neprokazuje izolaci uložených pozic. Úplný průchod kampaní a ukládání postupu zatím nejsou ověřené."
+      "detail": "Dílčí testy změn mise, trasy, kamery a herních cílů prošly. Opožděný výsledek staré mise nemá ovlivnit novou po připojení. Úplný průchod kampaní a izolace uložených pozic zatím nejsou ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Míření, pohyb, značky, počasí a výměna modelu spoluhráče prošly dílčími testy. Nová výměna modelu vyžaduje ověřený nový model a uvolněné sedadlo. Úplná synchronizace NPC, dopravy, fyziky, policie a skutečná změna vlastní postavy zůstávají neověřené."
+      "detail": "Dílčí testy pohybu, značek, počasí, výměny modelů i bezpečného ukončování replik prošly. U neověřené identity nebo obsazeného vozidla se destruktivní akce neprovede. Úplná synchronizace NPC, dopravy, fyziky a policie ještě není ověřená ve hře."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T15:09:33.249Z",
+      "title": "Bezpečné ukončení replik a mise: 277 scénářů",
+      "detail": "206 Go, 41 samostatných C++ a 30 místních UDP testů prošlo. Testy pokrývají opožděné výsledky, nové pokusy a nejasnou identitu nebo obsazení replik. Nejnovější zdroj stále vyžaduje skutečné herní ověření."
+    },
     {
       "time": "2026-12-26T14:49:59.053Z",
       "title": "Šest kontrol samostatné QA větve prošlo",
