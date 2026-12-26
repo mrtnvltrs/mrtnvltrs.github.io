@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:18:05.654Z",
+  "updatedAt": "2026-12-26T13:32:51.737Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější spojený zdrojový kandidát prošel 224 testovacími scénáři: 177 Go, 28 samostatných C++ a 19 skutečných místních síťových testů. Přibylo přesné ověření identity taxi. Soukromé sestavení obou platforem a úplné skutečné hraní zatím nejsou ověřené.",
+  "summary": "Nejnovější soukromý integrovaný zdrojový kandidát prošel 236 testovacími scénáři: 183 Go, 31 samostatných C++ a 22 místních síťových testů. Přibylo oboustranné ověření cestujícího v taxi a oprava rychlé změny mise. Samostatná spolupracující větev prošla skutečným Windows a Mac sestavením. Společný ověřený herní balíček a živé hraní stále zbývají.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Kamera a skutečné pozorované herní kontrolní body jsou v interním zdroji omezeny na aktuální pokus mise. Kombinované regrese a síťové testy prošly. Kompletní průchod kampaní a skutečný hostův save zatím nejsou ověřené."
+      "detail": "Rychlé ukončení a opakování mise, skutečně pozorované kontrolní body, kamera, cíl a odchod pasažérů jsou v interním zdroji omezeny na aktuální pokus. Kombinované regrese a síťové testy prošly. Kompletní průchod kampaní a skutečné ukládání postupu zatím nejsou ověřené."
     },
     {
       "id": "world",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Offline zombie vlny, vodítko Cops & Robbers i přesné ověření identity taxi prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní, nastoupení pasažérů a všechny online efekty miniher ještě nejsou ověřené."
+      "detail": "Offline zombie výzva, Cops & Robbers a taxi s oboustranným potvrzením skutečného sedadla/vystoupení druhého hráče prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní, NPC taxi a úplné online účinky všech miniher se ještě musí ověřit."
     },
     {
       "id": "host",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T13:32:51.737Z",
+      "title": "Příběh, taxi a izolace savů: 236 testovacích scénářů",
+      "detail": "183 Go, 31 samostatných C++ a 22 místních UDP scénářů prošlo. Zahrnují oboustranný důkaz sedadla/vystoupení, rychlý restart mise a kontrolu neúplně podporovaných importů pro izolaci. Skutečná izolace a gameplay nejsou ověřeny. Samostatná spolupracující větev prošla Windows i Mac sestavením; nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T13:18:05.654Z",
       "title": "Taxi a spojené opravy: 224 testovacích scénářů",
