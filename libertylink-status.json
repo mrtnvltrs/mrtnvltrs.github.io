@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T12:24:17.440Z",
+  "updatedAt": "2026-12-26T12:44:25.185Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Soukromý nativní Mac build, launcher a místní server byly úspěšně sestaveny a ověřeny na sestavení. Předchozí sada 20 samostatných a 12 místních síťových testů prošla. Windows moderní launcher se dále opravuje; kompletní společné hraní a izolace savů zatím ověřeny nejsou.",
+  "summary": "Soukromý nativní Mac build je sestaven. Windows základní launcher a server byly také sestaveny a všech osm testů moderního rozhraní prošlo. Pokračuje příprava společného webového účtu a online funkcí, veřejný účet zatím nemá ověřený server. Úplné hraní a izolace savů stále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Soukromý Mac launcher se serverem byl sestaven a jeho balíček ověřen. Test Windows moderního launcheru odhalil chybu, na opravě se pracuje. Skutečné ovládání a herní izolace zbývají."
+      "detail": "Mac launcher a server jsou sestavené. Windows základní launcher a server byly sestaveny; všech osm testů moderního rozhraní a propojení prošlo. Zbývá nativní Windows balíček a živé ověření."
     },
     {
       "id": "story",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Windows i Mac mají oddělené testovací klienty komunitních operací. Ověřené jsou typované požadavky, opětovné připojení a odmítnutí chybných zpráv. Skutečné efekty, ukládání a produkční herní vstup ještě ne."
+      "detail": "Web obsahuje formulář účtu a seznam serverů; oba launchery mají testovací klienty komunitních operací. Veřejný účet zatím není aktivní, protože chybí ověřený HTTPS server. Společná identita, herní vstup a online efekty čekají na integrační ověření."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T12:44:25.185Z",
+      "title": "Moderní Windows rozhraní: 8/8 testů",
+      "detail": "Základní Windows launcher a server byly sestaveny, testy moderního ovládání prošly. Kompletní moderní Windows balíček, skutečné webové přihlášení a online hraní zbývají. Žádné nové vydání."
+    },
     {
       "time": "2026-12-26T12:24:17.440Z",
       "title": "Soukromé Mac sestavení úspěšné",
