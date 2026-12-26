@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T01:13:51.659Z",
+  "updatedAt": "2026-12-26T01:57:35.203Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Pokračuje společná místní integrace. Regresní testy oprav reconnectu, ukončené mise a zombie vlny prošly; finální multiplatformní hraní a bezpečné veřejné CI nadále čekají na ověření.",
+  "summary": "Pokračuje společný místní vývoj: opravy reconnectu, ukončené mise, zombie vlny a zastaralé filmové kamery prošly cílenými regresními testy. Community a soukromé LAN/story zůstávají oddělené; pro Community se připravuje vlastní herní transport. Finální hraní stále čeká na ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Dílčí opravy při změně mise a reconnectu prošly místními síťovými testy. Ukončená mise se po ztrátě spojení znovu neotevře bez skutečného herního restartu. Celá kampaň ještě není ověřená."
+      "detail": "Opravy seat mapy, aktérů, ukončené mise i zastaralé filmové kamery při změně mise prošly místními síťovými testy. Celá kampaň a skutečné ovládání kamery zatím nejsou ověřené."
     },
     {
       "id": "world",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Taxi v interní integraci, nákladní checkpointy v nové testované sadě. Garáže, byty a kooperativní režimy mají prověřené serverové modely; skutečné herní efekty zbývají."
+      "detail": "Taxi a nákladní checkpointy mají testované integrované části. Garáže, byty a další aktivity čekají na ověření herních efektů. Community má samostatný základ účtů a testované rozhraní; vlastní autentizovaný herní transport se teprve připravuje."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T01:57:35.203Z",
+      "title": "Filmová kamera a příprava Community transportu",
+      "detail": "Oprava zastaralé kamery po změně kandidáta mise prošla cílenými místními regresními testy. Community zůstává samostatný režim a skutečný herní transport je ve vývoji."
+    },
     {
       "time": "2026-12-26T01:13:51.659Z",
       "title": "Další místní opravy a regrese",
