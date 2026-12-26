@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T03:00:56.118Z",
+  "updatedAt": "2026-12-26T03:35:26.826Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
-  "latestRelease": "RC5.1",
-  "summary": "Pokračuje lokální vývoj 1.0. Na Macu i Windows prošlo izolované testovací propojení launcheru, samostatného nativního procesu a Community transportu. Jde o syntetické ověření, nikoli skutečné GTA hraní. Produkční herní adaptéry, bezpečná izolace savů a úplný příběh zbývají.",
+  "latestRelease": "Community Preview 1 (experimentální)",
+  "summary": "Příprava finální 1.0 pokračuje. Samostatný experimentální Community Preview má úspěšná sestavení pro obě platformy, nikoli ověřené herní připojení. Další místní kontrola sjednotila testovací profily a IPC; skutečné hraní, izolace savů a úplný příběh zbývají.",
   "milestones": [
     {
       "id": "stability",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Community má oddělený testovací TLS transport a úspěšné syntetické ověření propojení launcheru s nativním procesem na Macu i Windows. Skutečné herní efekty, opravdový vstup do hry a izolaci savů je ještě potřeba ověřit."
+      "detail": "Community má testované připojení, IPC, profilové a serverové modely aktivit a majetku. Skutečné herní efekty, ověřená izolace savů a produkční vstup zůstávají nedokončené."
     },
     {
       "id": "reports",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Předchozí interní CI a nativní Mac build prošly. Aktuální místní kandidát prošel cílenými regresními testy; úplné sestavení a herní ověření této verze stále zbývají."
+      "detail": "Samostatné experimentální sestavení Community Preview 1 bylo publikované; nejde o finální 1.0 ani akceptaci kompletního multiplayeru. Finální verze čeká na úplné sjednocení, sestavení a herní ověření."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T03:35:26.826Z",
+      "title": "Experimentální Community Preview a další integrace",
+      "detail": "Samostatná preview sestavení pro Windows a macOS prošla CI. Nejedná se o ověřené vydání 1.0. Profilové a herní testy nadále pokračují."
+    },
     {
       "time": "2026-12-26T03:00:56.118Z",
       "title": "Oba testovací nativní IPC klienti ověřeni",
