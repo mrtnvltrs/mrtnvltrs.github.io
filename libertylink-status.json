@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T02:30:45.323Z",
+  "updatedAt": "2026-12-26T03:00:56.118Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Příprava 1.0 pokračuje. Dva místní testovací Mac klienti úspěšně komunikovali s odděleným Community transportem; nejde o připojení do skutečné GTA hry. Windows testovací sestavení prošlo izolovanou CI. Celá kampaň, Community gameplay a izolace savů stále čekají na ověření.",
+  "summary": "Pokračuje lokální vývoj 1.0. Na Macu i Windows prošlo izolované testovací propojení launcheru, samostatného nativního procesu a Community transportu. Jde o syntetické ověření, nikoli skutečné GTA hraní. Produkční herní adaptéry, bezpečná izolace savů a úplný příběh zbývají.",
   "milestones": [
     {
       "id": "stability",
@@ -52,7 +52,7 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Community má oddělený testovací TLS transport a úspěšnou místní komunikaci dvou testovacích klientů na Macu. Garáže, byty a další aktivity stále čekají na skutečné herní efekty a bezpečnou izolaci savů."
+      "detail": "Community má oddělený testovací TLS transport a úspěšné syntetické ověření propojení launcheru s nativním procesem na Macu i Windows. Skutečné herní efekty, opravdový vstup do hry a izolaci savů je ještě potřeba ověřit."
     },
     {
       "id": "reports",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T03:00:56.118Z",
+      "title": "Oba testovací nativní IPC klienti ověřeni",
+      "detail": "Windows izolovaná hosted CI prošla runtime testem pojmenované roury a TLS. Mac úspěšně ověřil komunikaci Swift launcheru se samostatným C++ procesem a testovacím Go transportem. Herní vstup zůstává neověřený."
+    },
     {
       "time": "2026-12-26T02:30:45.323Z",
       "title": "Community testovací transport a klient macOS",
