@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T15:09:33.249Z",
+  "updatedAt": "2026-12-26T15:24:30.211Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější integrovaný zdroj prošel 277 testovacími scénáři. Přibylo bezpečnější odstraňování synchronizovaných aut a postav i ochrana proti opožděným výsledkům mise. Samostatná QA větev prošla Windows a Mac sestavením. Skutečné společné hraní a ověření všech požadovaných funkcí stále zbývá.",
+  "summary": "Nejnovější integrovaný zdroj prošel 277 scénáři. Samostatná QA větev ověřila také skutečné okno Windows launcheru a životní cyklus Windows procesů. Mac kontrola má ještě nevyřešenou statickou regresi. Skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T15:24:30.211Z",
+      "title": "Skutečné okno Windows launcheru ověřeno",
+      "detail": "Nativní test okna a Windows životní cyklus prošly. Mac QA scénáře běžely, ale statická kontrola skončila chybou; čeká se na opravenou kontrolu. Nejde o herní test ani vydání."
+    },
     {
       "time": "2026-12-26T15:09:33.249Z",
       "title": "Bezpečné ukončení replik a mise: 277 scénářů",
