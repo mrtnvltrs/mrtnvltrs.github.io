@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:58:32.068Z",
+  "updatedAt": "2026-12-26T14:14:01.576Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější spojený zdrojový kandidát prošel 264 testovacími scénáři: 203 Go, 35 samostatných C++ a 26 skutečných místních síťových testů. Opravené F10 zachovává připojení a oprávnění, F3 odděluje navigaci od akcí, VIP kontroluje čerstvé průjezdy a zombie vlny neobnovují ukončený stav. Úplná hratelnost a veřejné přihlášení stále čekají na ověření.",
+  "summary": "Nejnovější ověřený soukromý kandidát prošel 264 zdrojovými a místními síťovými scénáři. Nové nativní sestavení pro Apple Silicon i samostatný launcher prošly kompilací. Dva izolované offline starty vykreslovaly po 90 sekund bez pádu. Úplná hratelnost, shodné Windows sestavení a veřejné online přihlášení stále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Úplné soukromé nativní sestavení Macu prošlo propojením a kontrolou podpisu; obě nativní části dříve prošly kompilací a 20 samostatných a 12 integračních testů. Nový kandidát zatím nebyl spuštěn ve hře."
+      "detail": "Nové nativní sestavení pro Apple Silicon prošlo propojením a kontrolou podpisu. Dva oddělené offline starty vykreslovaly v Metal po 90 sekund bez pádu. Shodné Windows sestavení a skutečné společné hraní nejsou zatím ověřené."
     },
     {
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Mac launcher a server jsou sestavené. Windows základní launcher a server byly sestaveny; všech osm testů moderního rozhraní a propojení prošlo. Zbývá nativní Windows balíček a živé ověření."
+      "detail": "Aktuální samostatný Mac launcher i odpovídající relay byly sestaveny a ověřeny jako ARM64. Dílčí testy Windows launcheru prošly. Aktuální propojený launcher, shodné Windows sestavení a živý start přes launcher ještě zbývají."
     },
     {
       "id": "story",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T14:14:01.576Z",
+      "title": "Nativní Mac sestavení a izolované starty",
+      "detail": "Nové nativní sestavení, podpis a samostatný launcher prošly. Dva oddělené offline profily vykreslovaly po 90 sekund bez pádu. Kampaň, herní mody a společné hraní to ještě neověřuje."
+    },
     {
       "time": "2026-12-26T13:58:32.068Z",
       "title": "F10, VIP a zombie: 264 testů",
