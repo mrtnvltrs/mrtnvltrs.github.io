@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:49:41.794Z",
+  "updatedAt": "2026-12-26T18:43:14Z",
   "version": "1.0",
-  "releaseState": "Preview 2 vydán; novější společný prerelease v přípravě",
-  "latestRelease": "Community Preview 2 (experimentální)",
-  "summary": "Tomáš zveřejnil Community Preview 2 z dřívější spárované QA revize. Novější soukromý integrovaný zdroj prošel 293 testy a čeká na spojení s odpovídajícími sestaveními pro Windows a Mac. Preview 2 neobsahuje všechny novější opravy, plné příběhové co-op ani veřejné Community hraní nejsou ověřené.",
+  "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
+  "latestRelease": "LibertyLink 0.5.0 Prerelease",
+  "summary": "Nové experimentální vydání LibertyLink 0.5.0 Prerelease je veřejně dostupné pro Windows a Apple Silicon ze stejné revize d346ea4. Všechny tři instalační soubory mají ověřené kontrolní součty. Izolovaný nativní Mac start běžel 92 sekund bez pádu; Windows sestavení a kontroly instalace prošly. Skutečný účet a profil byly ověřeny v omezeném režimu. Plný příběhový co-op, veřejná registrace a živé Community hraní stále vyžadují ověření.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Nativní Mac sestavení prošlo propojením a kontrolou podpisu. Tři oddělené offline starty včetně načtení čistého příběhu prošly bez pádu. Nejnovější zdrojová změna teprve čeká na opětovné nativní sestavení a společné hraní."
+      "detail": "Přesný kandidát d346ea4 na Macu prošel kompletním nativním sestavením, podpisem a 92sekundovým izolovaným offline startem bez pádu. Windows nativní CI prošla. Skutečné společné hraní a dlouhodobá stabilita zatím nejsou ověřené."
     },
     {
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Soukromý Mac launcher a odpovídající relay byly sestaveny. Samostatná QA větev prošla Windows nativním sestavením, Tauri, Mac sestavením i kontrolou dvojice balíčků. Nejnovější integrovaný zdroj a skutečný herní start přes launcher ještě vyžadují ověření."
+      "detail": "Oba instalační balíčky vycházejí ze stejného d346ea4. Windows instalace/odinstalace a WebView2 okno prošly; Mac SwiftUI launcher, relay a makety správy účtů prošly. Vydané soubory mají ověřené SHA-256. Herní start přes launcher v obou směrech ještě vyžaduje ověření."
     },
     {
       "id": "story",
@@ -52,22 +52,27 @@
       "id": "online",
       "title": "Rozšířené online režimy",
       "state": "working",
-      "detail": "Webový formulář, správa hesla, odhlášení všech relací, preference aktivity a seznam serverů respektují ověřovací kontrakt launcherů; 234 simulovaných kontrol prošlo. Veřejný endpoint ještě není připojen, přihlášení zůstává uzavřené. Skutečné online hraní a sdílený účet čekají na integrační ověření."
+      "detail": "Skutečné vytvoření účtu, přihlášení a profil ověřil provozovatel přes HTTPS, na Macu prošly izolované simulace správy účtu. Neomezená veřejná registrace nebyla nezávisle potvrzena; webové přihlášení není propojeno. Community gameplay zůstává uzavřený, dokud neprojde ověření herního transportu a savů."
     },
     {
       "id": "reports",
       "title": "Automatická hlášení chyb",
       "state": "tested",
-      "detail": "Bezpečnost lokální anonymizované fronty prošla testy na obou platformách. V připravené verzi je vzdálené odesílání vypnuté; živé vydání se zatím nezměnilo."
+      "detail": "Bezpečná lokální anonymizovaná fronta prošla dílčími testy. Automatické odesílání produkčních hlášení a soukromí v živém prostředí zatím nejsou ověřené."
     },
     {
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Finální 1.0 není vydaná. Soukromý Mac kandidát prošel kompletním sestavením. Zbývá shodné Windows sestavení a skutečné ověření všech požadovaných funkcí na obou systémech."
+      "detail": "LibertyLink 0.5.0 Prerelease je zveřejněn z přesného d346ea4, s ověřenými Windows a macOS balíčky. Nejde o finální 1.0. Zbývá skutečný crossplay, příběh, životní cyklus herních entit, izolace savů a úplné hraní požadovaných režimů."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T18:43:14Z",
+      "title": "LibertyLink 0.5.0 Prerelease vydán",
+      "detail": "Oba systémy mají spárované ověřené balíčky z d346ea4. Windows instalátor a portable ZIP, Apple Silicon launcher a relay; součty odpovídají vydání. Mac izolovaný nativní start 92 s bez pádu. Community herní vstup a úplný příběh zůstávají neověřené."
+    },
     {
       "time": "2026-12-26T16:49:41.794Z",
       "title": "Preview 2 zveřejněn; novější společný zdroj má 293 testů",
