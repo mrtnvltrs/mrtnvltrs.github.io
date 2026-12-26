@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T13:02:25.867Z",
+  "updatedAt": "2026-12-26T13:18:05.654Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Oba weby jsou sjednocené a funkční. Nejnovější spojené zdrojové opravy prošly 211 testovacími scénáři: 170 Go, 25 samostatných C++ a 16 skutečných místních síťových testů. Připravuje se odpovídající Windows sestavení a další herní účinky; skutečné hraní zatím není ověřeno.",
+  "summary": "Nejnovější spojený zdrojový kandidát prošel 224 testovacími scénáři: 177 Go, 28 samostatných C++ a 19 skutečných místních síťových testů. Přibylo přesné ověření identity taxi. Soukromé sestavení obou platforem a úplné skutečné hraní zatím nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Offline tři zombie vlny a nativní vodítko Cops & Robbers prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní a úplné online účinky všech miniher se ještě musí ověřit."
+      "detail": "Offline zombie vlny, vodítko Cops & Robbers i přesné ověření identity taxi prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní, nastoupení pasažérů a všechny online efekty miniher ještě nejsou ověřené."
     },
     {
       "id": "host",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T13:18:05.654Z",
+      "title": "Taxi a spojené opravy: 224 testovacích scénářů",
+      "detail": "177 Go testů, 28 samostatných C++ a 19 místních UDP scénářů prošlo. Ověření identity taxi odmítá změnu vozidla, zastaralé potvrzení a nesprávnou relaci; skutečné nastoupení pasažéra je ve vývoji. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T13:02:25.867Z",
       "title": "Spojené opravy: 211 testovacích scénářů",
