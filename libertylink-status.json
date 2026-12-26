@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T00:02:51.799Z",
+  "updatedAt": "2026-12-26T00:27:04.866Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Obě platformy prošly dalším interním CI. Úplná nativní kompilace Macu uspěla a izolovaný proces hry běžel 36 minut bez zaznamenaného pádu. Ovládání, příběhový co-op a propojení obou platforem ještě vyžadují skutečné herní ověření.",
+  "summary": "Příprava nové verze pokračuje: místní regresní testy oprav připojení a přechodu mise prošly. Izolovaný nativní Mac proces běžel bez pádu; skutečné multiplatformní hraní stále čeká na ověření. Bezpečné CI je připravené, nikoli nasazené.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Aktuální interní integrace rozpoznává 33 příběhových kandidátů. Nová testovaná sada s katalogem 85 a diagnostikou izolace pozic prošla kompatibilitou. Celá kampaň a skutečné savy ještě nejsou ověřeny."
+      "detail": "Dílčí opravy při změně mise a znovupřipojení prošly lokálními regresními testy. Celá kampaň a skutečné pozice ještě nejsou ověřeny."
     },
     {
       "id": "world",
@@ -58,16 +58,21 @@
       "id": "reports",
       "title": "Automatická hlášení chyb",
       "state": "tested",
-      "detail": "Anonymizované fronty na obou platformách prošly simulovanými testy. Živé nahrávání je nutné ověřit po autorizaci."
+      "detail": "Bezpečnost lokální anonymizované fronty prošla testy na obou platformách. V připravené verzi je vzdálené odesílání vypnuté; živé vydání se zatím nezměnilo."
     },
     {
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Další interní CI obou platforem a úplný nativní Mac build úspěšné. Izolovaný test spuštění proběhl bez pádu; kompletní hraní a všechny požadované funkce zůstávají podmínkou vydání."
+      "detail": "Interní CI a nativní Mac build prošly. Další místní integrace prošly regresními testy; bezpečné nové CI je připravené, ale nenasazené. Finální verze čeká na herní ověření."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T00:27:04.866Z",
+      "title": "Další lokální regresní testy prošly",
+      "detail": "Opravy znovupřipojení, přechodu mise a bezpečné diagnostiky prošly cílenými testy. Skutečné hraní i nové CI stále čekají na ověření."
+    },
     {
       "time": "2026-12-26T00:02:51.799Z",
       "title": "Úplný nativní Mac build a izolovaný test spuštění",
