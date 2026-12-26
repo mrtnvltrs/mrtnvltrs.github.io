@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T12:06:39.186Z",
+  "updatedAt": "2026-12-26T12:24:17.440Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Finální 1.0 je ve vývoji. Obě nativní části a launcher Windows se zkompilovaly; 20 samostatných a 12 místních síťových integračních testů prošlo. Kompletní společné hraní, skutečné savy a všechny herní režimy zůstávají neověřené.",
+  "summary": "Soukromý nativní Mac build, launcher a místní server byly úspěšně sestaveny a ověřeny na sestavení. Předchozí sada 20 samostatných a 12 místních síťových testů prošla. Windows moderní launcher se dále opravuje; kompletní společné hraní a izolace savů zatím ověřeny nejsou.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Obě nativní části se zkompilovaly; prošlo 20 samostatných a 12 síťových integračních testů. Stabilita při skutečném hraní na obou systémech zatím nebyla potvrzena."
+      "detail": "Úplné soukromé nativní sestavení Macu prošlo propojením a kontrolou podpisu; obě nativní části dříve prošly kompilací a 20 samostatných a 12 integračních testů. Nový kandidát zatím nebyl spuštěn ve hře."
     },
     {
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Moderní launchery prošly dílčími kontrolami a Windows sestavením. Kontrola přípravy hostitelské zálohy a hostovského profilu prošla simulovaným testem; skutečné ovládání a herní izolace zbývají."
+      "detail": "Soukromý Mac launcher se serverem byl sestaven a jeho balíček ověřen. Test Windows moderního launcheru odhalil chybu, na opravě se pracuje. Skutečné ovládání a herní izolace zbývají."
     },
     {
       "id": "story",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Finální 1.0 není vydaná. Přibyly sjednocené regresní testy a kontrola přípravy záloh. Před vydáním zbývá úplné sestavení a skutečné ověření všech požadovaných funkcí na Macu i Windows."
+      "detail": "Finální 1.0 není vydaná. Soukromý Mac kandidát prošel kompletním sestavením. Zbývá shodné Windows sestavení a skutečné ověření všech požadovaných funkcí na obou systémech."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T12:24:17.440Z",
+      "title": "Soukromé Mac sestavení úspěšné",
+      "detail": "Nativní Mac kandidát, launcher a místní server prošly sestavením a kontrolou balíčku. Nový kandidát nebyl spuštěn, do běžných savů se nezasahovalo. Windows moderní launcher se dále opravuje. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T12:06:39.186Z",
       "title": "Dílčí testy synchronizace a kontrola savů",
@@ -162,11 +167,6 @@
       "time": "2026-12-25T22:11:00Z",
       "title": "Time Trial a příběhová interakce",
       "detail": "Nové funkce prošly společnými lokálními síťovými testy a kompilací nativních adaptérů."
-    },
-    {
-      "time": "2026-12-25T21:59:00Z",
-      "title": "Opravy launcheru a oprávnění hostitele",
-      "detail": "Opravené ovládání, testy serverových oprávnění a diagnostika na obou platformách."
     }
   ]
 }
