@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T16:21:39.004Z",
+  "updatedAt": "2026-12-26T16:42:31.265Z",
   "version": "1.0",
-  "releaseState": "Ve vývoji",
+  "releaseState": "Příprava veřejného prerelease",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Integrovaný zdroj prošel 285 testy. Opravené ověření obsazení sedadel, opětovné nastupování a platnost stavu při Cops. Samostatná QA větev ověřila odpovídající Windows a Mac balíčky. Skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
+  "summary": "Připravujeme veřejnou testovací verzi po sjednocení zdrojů a ověření odpovídajících sestavení Mac a Windows. Společný vývojový zdroj zatím prošel 285 testy; samostatná QA větev ověřila dvojici interních balíčků. Prerelease ještě nebyl zveřejněn a plná příběhová kooperace ani veřejná Community hra nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T16:42:31.265Z",
+      "title": "Veřejný prerelease v přípravě",
+      "detail": "Nejnovější opravy budou sjednoceny s odpovídajícím Mac a Windows sestavením. Vydání zůstane označené jako experimentální, s přesnými omezeními; nejde o finální 1.0 ani veřejnou Community aktivaci."
+    },
     {
       "time": "2026-12-26T16:21:39.004Z",
       "title": "Společná integrace vozidel a Cops: 285 scénářů",
