@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T12:54:59.665Z",
+  "updatedAt": "2026-12-26T13:02:25.867Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Oba projectové weby mají sjednocený GTA IV vzhled. Dalších 147 serverových regresních testů a tři místní síťové scénáře prošly; připravuje se rozšíření traineru a offline zombie výzvy. Veřejný účet zatím není aktivní. Skutečné společné hraní a úplné ověření všech funkcí stále zbývá.",
+  "summary": "Oba weby jsou sjednocené a funkční. Nejnovější spojené zdrojové opravy prošly 211 testovacími scénáři: 170 Go, 25 samostatných C++ a 16 skutečných místních síťových testů. Připravuje se odpovídající Windows sestavení a další herní účinky; skutečné hraní zatím není ověřeno.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Ověření kandidáta mise a revize filmové kamery prošlo 147 serverovými regresními testy a třemi skutečnými místními síťovými scénáři. Celá kampaň a uložení skutečného postupu nejsou ověřené."
+      "detail": "Kamera a skutečné pozorované herní kontrolní body jsou v interním zdroji omezeny na aktuální pokus mise. Kombinované regrese a síťové testy prošly. Kompletní průchod kampaní a skutečný hostův save zatím nejsou ověřené."
     },
     {
       "id": "world",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Offline zombie challenge má tři skutečné vlny, časový limit a ověření dokončení. Její logika a kompilace obou platforem prošly; skutečná hra a úplné síťové účinky miniher nejsou ověřené."
+      "detail": "Offline tři zombie vlny a nativní vodítko Cops & Robbers prošly dílčími testy a kompilací obou adaptérů. Skutečné hraní a úplné online účinky všech miniher se ještě musí ověřit."
     },
     {
       "id": "host",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T13:02:25.867Z",
+      "title": "Spojené opravy: 211 testovacích scénářů",
+      "detail": "170 serverových a transportních testů, 25 čistých C++ a 16 skutečných místních UDP scénářů prošlo. Zahrnují kameru a kontrolní body mise, trainer, offline zombie výzvu a nativní vodítko Cops & Robbers. Nejde o nové vydání ani důkaz funkčního hraní."
+    },
     {
       "time": "2026-12-26T12:54:59.665Z",
       "title": "Nový vzhled webů a další herní regrese",
