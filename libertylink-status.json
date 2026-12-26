@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T00:27:04.866Z",
+  "updatedAt": "2026-12-26T01:13:51.659Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Příprava nové verze pokračuje: místní regresní testy oprav připojení a přechodu mise prošly. Izolovaný nativní Mac proces běžel bez pádu; skutečné multiplatformní hraní stále čeká na ověření. Bezpečné CI je připravené, nikoli nasazené.",
+  "summary": "Pokračuje společná místní integrace. Regresní testy oprav reconnectu, ukončené mise a zombie vlny prošly; finální multiplatformní hraní a bezpečné veřejné CI nadále čekají na ověření.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Dílčí opravy při změně mise a znovupřipojení prošly lokálními regresními testy. Celá kampaň a skutečné pozice ještě nejsou ověřeny."
+      "detail": "Dílčí opravy při změně mise a reconnectu prošly místními síťovými testy. Ukončená mise se po ztrátě spojení znovu neotevře bez skutečného herního restartu. Celá kampaň ještě není ověřená."
     },
     {
       "id": "world",
@@ -34,7 +34,7 @@
       "id": "minigames",
       "title": "F3 minihry",
       "state": "working",
-      "detail": "Zombie vlny mají hostitelský prototyp s diváky v interní integraci; závody, Time Trial, Cops & Robbers a VIP konvoj prošly regresí. Sdílený NPC boj a Deathmatch nejsou funkčně potvrzené."
+      "detail": "Oprava opětovného spuštění stejné zombie vlny po výpadku prošla regresí. Závody, Time Trial a další režimy mají dílčí místní testy; živé společné hraní zbývá."
     },
     {
       "id": "host",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "Interní CI a nativní Mac build prošly. Další místní integrace prošly regresními testy; bezpečné nové CI je připravené, ale nenasazené. Finální verze čeká na herní ověření."
+      "detail": "Předchozí interní CI a nativní Mac build prošly. Aktuální místní kandidát prošel cílenými regresními testy; úplné sestavení a herní ověření této verze stále zbývají."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T01:13:51.659Z",
+      "title": "Další místní opravy a regrese",
+      "detail": "Opravy znovuotevření ukončené mise a zombie vlny po reconnectu prošly cílenými testy. Celý předchozí místní kandidát prošel síťovými regresními scénáři. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-26T00:27:04.866Z",
       "title": "Další lokální regresní testy prošly",
