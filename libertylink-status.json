@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-25T23:08:16.088Z",
+  "updatedAt": "2026-12-26T00:02:51.799Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "RC5.1",
-  "summary": "Další interní kandidát prošel 39 C++ a síťovými scénáři včetně kompatibility starších klientů. Aktuální Windows sestavení vytvořilo instalátor; připravuje se izolované skutečné hraní Mac–Windows.",
+  "summary": "Obě platformy prošly dalším interním CI. Úplná nativní kompilace Macu uspěla a izolovaný proces hry běžel 36 minut bez zaznamenaného pádu. Ovládání, příběhový co-op a propojení obou platforem ještě vyžadují skutečné herní ověření.",
   "milestones": [
     {
       "id": "stability",
       "title": "Stabilita Mac / Windows",
       "state": "tested",
-      "detail": "Cílené kandidátní opravy dvou pádů prošly kompilací a regresními testy. Čeká skutečné hraní a opakované připojení."
+      "detail": "Cílené opravy prošly sestavením a regresními testy obou platforem. Izolovaný nativní Mac proces běžel 36 minut bez zaznamenaného pádu; ovládání a síťové hraní ještě nejsou ověřeny."
     },
     {
       "id": "launcher",
@@ -64,10 +64,15 @@
       "id": "release",
       "title": "Finální vydání 1.0",
       "state": "working",
-      "detail": "První interní CI obou platforem úspěšná; další Windows instalátor vytvořen, čeká dokončení aktuálního Mac CI. Skutečné hraní se připravuje."
+      "detail": "Další interní CI obou platforem a úplný nativní Mac build úspěšné. Izolovaný test spuštění proběhl bez pádu; kompletní hraní a všechny požadované funkce zůstávají podmínkou vydání."
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T00:02:51.799Z",
+      "title": "Úplný nativní Mac build a izolovaný test spuštění",
+      "detail": "Obě platformy prošly dalším CI. Nativní Mac proces běžel 36 minut bez zaznamenaného pádu; skutečné ovládání ani crossplay ještě nebyly potvrzeny."
+    },
     {
       "time": "2026-12-25T23:08:16.088Z",
       "title": "Další kandidát prošel 39 testovacími scénáři",
