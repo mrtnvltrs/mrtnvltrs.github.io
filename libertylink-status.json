@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T14:37:29.149Z",
+  "updatedAt": "2026-12-26T14:49:59.053Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější integrovaný zdroj prošel 270 zdrojovými a místními síťovými scénáři. F10 zobrazuje stav příběhové ochrany hosta a změna vzhledu spoluhráče bezpečněji zachovává původní model a obsazení vozidla. Předchozí izolované Mac sestavení prošlo třemi starty bez pádu; nejnovější změny a úplné hraní ještě nejsou ověřené ve hře.",
+  "summary": "Nejnovější integrovaný zdroj prošel 270 zdrojovými a místními síťovými scénáři. F10 stav ochrany a bezpečnější výměna modelu spoluhráče prošly dílčími testy. Samostatná spolupracující QA větev prošla šesti kontrolami, včetně skutečných Windows a Mac sestavení. Ještě neověřila totožnou nejnovější integraci ani hraní GTA.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Aktuální samostatný Mac launcher i odpovídající relay byly sestaveny a ověřeny jako ARM64. Dílčí testy Windows launcheru prošly. Aktuální propojený launcher, shodné Windows sestavení a živý start přes launcher ještě zbývají."
+      "detail": "Soukromý Mac launcher a odpovídající relay byly sestaveny. Samostatná QA větev prošla Windows nativním sestavením, Tauri, Mac sestavením i kontrolou dvojice balíčků. Nejnovější integrovaný zdroj a skutečný herní start přes launcher ještě vyžadují ověření."
     },
     {
       "id": "story",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T14:49:59.053Z",
+      "title": "Šest kontrol samostatné QA větve prošlo",
+      "detail": "Windows nativní sestavení, Tauri, Mac sestavení, vizuální a integrační kontroly a ověření dvojice balíčků skončily úspěšně. Tento výsledek není skutečné hraní GTA ani ověření nejnovějšího společného zdroje."
+    },
     {
       "time": "2026-12-26T14:37:29.149Z",
       "title": "Bezpečnější model spoluhráče a F10: 270 scénářů",
