@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T15:50:37.704Z",
+  "updatedAt": "2026-12-26T16:04:41.788Z",
   "version": "1.0",
   "releaseState": "Ve vývoji",
   "latestRelease": "Community Preview 1 (experimentální)",
-  "summary": "Nejnovější integrovaný zdroj prošel 277 scénáři. Samostatná oprava mapových značek F3 prošla testy obou nativních adaptérů a místního UDP. Pokračuje integrace animací a přechodů misí; skutečné společné hraní a úplné ověření všech funkcí nadále zbývá.",
+  "summary": "Integrovaný zdroj prošel 281 testy. Opravené zotavení animací spoluhráče, mapové značky F3 a přijímání aktuálního pozorovaného stavu po přechodu scény či připojení. Skutečné společné hraní, izolace savů a úplné ověření všech funkcí nadále zbývá.",
   "milestones": [
     {
       "id": "stability",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-26T16:04:41.788Z",
+      "title": "Společná integrace animací, misí a F3: 281 scénářů",
+      "detail": "207 Go, 42 samostatných C++ a 32 skutečných místních UDP testů prošlo. Dále prošly extrahované kontroly obou nativních adaptérů a opravená kontrola syntaxe. Nejde o nový herní build nebo vydání."
+    },
     {
       "time": "2026-12-26T15:50:37.704Z",
       "title": "Ochrana značek miniher F3",
