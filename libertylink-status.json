@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T04:12:21.805Z",
+  "updatedAt": "2026-12-27T04:33:59.774Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Aktuální společný zdroj prošel 91/91 přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Nově je ověřena ochrana proti úpravě nesprávného vozidla, převod stejného vozu mezi hráčem a hostitelským světem a čerstvost GPS trasy. Předchozí dvojice Mac/Windows prošla všemi čtyřmi CI úlohami, nejnovější opravy však vyžadují další sestavení. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Finální 1.0 ani veřejná Community hra nejsou připravené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový kandidát prošel 92/92 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami; závěrečné dvě testovací opravy prošly dalšími 3/3 scénáři. Ověřena ochrana identity řidičů a spolujezdců při opakovaném přidělení herních objektů. Nejnovější sestavení macOS vyžaduje opakování kvůli časování testů. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Finální 1.0 ani veřejná Community hra nejsou připravené.",
   "milestones": [
     {
       "id": "stability",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Regrese identity skutečných řidičů, ztracených paketů, bezpečného přidělení a převodu vozidel prošly; probíhá integrace pasažérů. Skutečné NPC, doprava, policie a vizuální poškození stále vyžadují herní ověření."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Integrace řidičů a pasažérů, bezpečného přidělení a převodu vozidel i ochrany proti záměně herních objektů prošla místními testy. Synchronizace policie, dopravy, vizuálního poškození a stejného živého světa ještě vyžaduje ověření."
     },
     {
       "id": "minigames",
@@ -40,7 +40,7 @@
       "id": "host",
       "title": "Hostitelská oprávnění a F4 trainer",
       "state": "tested",
-      "detail": "Oprávnění hostitele a vybrané akce traineru mají úspěšné dílčí testy. Nové ovládání barev vlastního vozidla prošlo kompilací obou platforem a testy ověření výsledku; hraní a změna vlastní postavy zbývají."
+      "detail": "Oprávnění hostitele a vybrané akce traineru mají úspěšné dílčí testy. Česká i anglická kontrola správně rozlišuje potvrzené oprávnění a blokování během mise i po zpoždění sítě. Skutečné hraní a změna vlastní postavy zbývají."
     },
     {
       "id": "social",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T04:33:59.774Z",
+      "title": "Řidiči a spolujezdci: 92/92 místních regresních testů",
+      "detail": "Opravy záměny herních objektů prošly nativními scénáři Mac/Windows a serverovou kontrolou. Závěrečné úpravy časování testů GPS a oprávnění mají 3/3 úspěšné opakované scénáře. Kompletní CI a skutečné společné hraní čekají na ověření. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-27T04:12:21.805Z",
       "title": "Bezpečná identita vozidel a GPS: 91/91 regresních testů",
