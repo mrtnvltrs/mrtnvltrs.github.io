@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T05:12:46.430Z",
+  "updatedAt": "2026-12-27T05:45:42.902Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový společný zdroj prošel 95/95 místními přenosnými regresními testy, kompletní serverovou kontrolou a nativními kompilátorovými kontrolami. Opravené časování příběhových kontrolních bodů po opětovném připojení a přehlednější připojení v obou launcherech doplňují bezpečné chování herních entit a hledanosti. Předchozí dvojice Mac/Windows prošla všemi čtyřmi sestavovacími úlohami; nové změny a Windows rozhraní ještě vyžadují odpovídající sestavení. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečné hraní kampaně, policejní AI a finální 1.0 nejsou ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový sjednocený zdroj prošel 97/97 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Opraveno sdílení světa při ověřené jízdě, stáří a vlastnictví mapových značek, kontrola času a počasí i experimentální zásahy do NPC hostitele. Předchozí dvojice Mac/Windows prošla všemi čtyřmi sestavovacími úlohami; nejnovější změny čekají na odpovídající sestavení. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečné hraní kampaně, společný živý svět a finální 1.0 ještě nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Předchozí oba instalační balíčky vycházejí ze stejného zdroje, jejich sestavovací kontroly prošly. V novém zdroji je volba sdíleného světa přímo u LAN připojení na obou moderních launcherech; Mac kompilátorová a syntetická kontrola prostředí prošla. Windows DOM test je připravený a čeká na odpovídající sestavení; herní start v obou směrech ještě vyžaduje ověření."
+      "detail": "Předchozí párové sestavení obou platforem včetně moderního Windows launcheru prošlo čtyřmi úlohami. Volba sdíleného světa je přímo u LAN připojení v obou moderních launcherech. Aktuální zdroj vyžaduje nové odpovídající sestavení a herní start v obou směrech."
     },
     {
       "id": "story",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Řidiči, pasažéři a bezpečný životní cyklus herních entit prošly místními testy. První část sdílené hledanosti má ověřený přenos a ochranu před opožděným potvrzením. Skutečné chování policie, dopravy, vizuálního poškození a stejného živého světa ještě vyžaduje ověření."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Místní testy opravily přerušení synchronizace při ověřené jízdě, záměnu mapových značek a bezpečné přiřazení zásahů do chodců hostitele. Sdílená hledanost a zásahy do NPC jsou experimentální a vypnuté ve výchozím nastavení; plná doprava, policejní AI, poškození vozidel a stejný živý svět zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T05:45:42.902Z",
+      "title": "Společný svět při jízdě a NPC: 97/97 místních regresních testů",
+      "detail": "Opravy autority hostitele, ověřených řidičů a spolujezdců, mapových značek, času/počasí a oblasti experimentálních NPC zásahů prošly místními scénáři. Předchozí společné Mac/Windows sestavení prošlo všemi čtyřmi úlohami. Nejnovější zdroj čeká na odpovídající sestavení; úplný herní svět, kampaň a poškození vozidel zatím nejsou ověřené. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-27T05:12:46.430Z",
       "title": "Kontrolní body mise a LAN launchery: 95/95 místních regresních testů",
