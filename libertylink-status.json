@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T05:45:42.902Z",
+  "updatedAt": "2026-12-27T06:15:20.432Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový sjednocený zdroj prošel 97/97 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Opraveno sdílení světa při ověřené jízdě, stáří a vlastnictví mapových značek, kontrola času a počasí i experimentální zásahy do NPC hostitele. Předchozí dvojice Mac/Windows prošla všemi čtyřmi sestavovacími úlohami; nejnovější změny čekají na odpovídající sestavení. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečné hraní kampaně, společný živý svět a finální 1.0 ještě nejsou ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nové zdrojové opravy sdílených vozidel, aktuálních sedadel a přesnějšího přehledu F10 prošly 98/98 místními přenosnými regresními testy, serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Předchozí dvojice Mac/Windows prošla všemi čtyřmi úlohami CI; nejnovější sjednocený kandidát s diagnostikou celistvosti světa se sestavuje. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Předchozí párové sestavení obou platforem včetně moderního Windows launcheru prošlo čtyřmi úlohami. Volba sdíleného světa je přímo u LAN připojení v obou moderních launcherech. Aktuální zdroj vyžaduje nové odpovídající sestavení a herní start v obou směrech."
+      "detail": "Předchozí přesná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně moderního Windows launcheru, jehož skutečné rozhraní má 24/24 úspěšných testů. Volba sdíleného světa je přímo u LAN připojení. Nejnovější sjednocený kandidát vyžaduje odpovídající sestavení a herní start."
     },
     {
       "id": "story",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Místní testy opravily přerušení synchronizace při ověřené jízdě, záměnu mapových značek a bezpečné přiřazení zásahů do chodců hostitele. Sdílená hledanost a zásahy do NPC jsou experimentální a vypnuté ve výchozím nastavení; plná doprava, policejní AI, poškození vozidel a stejný živý svět zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Nové místní testy důsledně ověřují aktuální řidiče a spolujezdce před označením scény za kompletní. F10 rozlišuje přesně ověřené, neúplné a starší herní záznamy. Nová diagnostika připravuje ověření úplnosti scény bez změny vlastního světa hosta. Vypínání jeho vlastní dopravy zůstává standardně vypnuté; poškození vozidel, společná AI a skutečné hraní zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T06:15:20.432Z",
+      "title": "Aktuální sedadla a F10: 98/98 místních regresních testů",
+      "detail": "Bezpečná kontrola obsazení jedoucího auta již vyžaduje čerstvé potvrzení sedadel. F10 ukazuje aktuální ověřený stav zvlášť od staršího nebo neúplného. Předchozí párové Mac/Windows sestavení prošlo všemi čtyřmi úlohami; nový sjednocený kandidát se sestavuje. Nejde o nové vydání ani důkaz funkčního hraní."
+    },
     {
       "time": "2026-12-27T05:45:42.902Z",
       "title": "Společný svět při jízdě a NPC: 97/97 místních regresních testů",
