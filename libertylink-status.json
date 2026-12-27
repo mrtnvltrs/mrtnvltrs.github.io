@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T09:15:59.063Z",
+  "updatedAt": "2026-12-27T09:44:42.771Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nové zdrojové opravy byly sjednoceny v lokálním kandidátu: 109/109 regresních testů i závodní testy serveru prošly. Opraveno zpožděné potvrzení návratu stejného vozidla, platnost stavu během pauzy a ochrana identity řidiče NPC. Nový kandidát zatím nebyl sestaven jako veřejné vydání ani otestován ve skutečné hře. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 109/109 regresí; přidána oprava rozporů v obsazení vozidel NPC, které dříve mohly zneplatnit celý seznam světa. Opravy pauzy, zpožděného potvrzení návratu auta a identity NPC zůstávají ověřené v lokálních scénářích. Nová dvojice sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Nová přesná společná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně nativních adaptérů, moderního Windows launcheru a testu okna WebView2 bez hry. 101/101 přenosných regresí. Skutečný start nové dvojice ve hře ještě zbývá."
+      "detail": "Dřívější společná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI a 101/101 přenosných regresí. Později odhalené chyby synchronizace znamenají, že se tato dvojice nepovažuje za finální herní kandidát. Nové ověřené zdrojové opravy čekají na sestavení obou platforem a bezpečný živý test."
     },
     {
       "id": "story",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Oprava zastaralého údaje o sedadle a bezpečné identity řidiče NPC, stejně jako zpožděné potvrzení návratu stejného vozidla, prošly sloučenou sadou 109/109 regresí. Sestavení a živý test nového kandidáta zbývají. Lokální doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Opravy rozporů v obsazení vozidel NPC, zastaralých údajů o sedadlech a zpožděného potvrzení návratu stejného vozidla prošly 109/109 lokálních regresí včetně obou nativních adaptérů. Sestavení a živý test nového kandidáta zbývají. Lokální doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T09:44:42.771Z",
+      "title": "Opravené rozpory v obsazení vozidel NPC",
+      "detail": "Doplněná ochrana na obou adaptérech odmítá rozporné obsazení sedadel, aniž by zneplatnila celý seznam světa. Opakovaná úplná lokální sada 109/109 prošla. Nová spárovaná sestavení a bezpečný živý test teprve zbývají; žádné nové vydání."
+    },
     {
       "time": "2026-12-27T09:15:59.063Z",
       "title": "Sjednocené zdrojové opravy: 109/109 regresí",
