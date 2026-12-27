@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T11:46:10.679Z",
+  "updatedAt": "2026-12-27T21:21:21.468Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 111/111 regresí a čtyřmi nativními kompilátorovými kontrolami; opraveno také falešné hlášení zásahů od připojeného hráče. Dřívější opravy obnovy NPC, sedadel, pauzy a návratu auta zůstávají ověřené lokálními testy. Plná vizuální synchronizace poškození vozidel a NPC ve skutečné hře zatím není podporovaná a ověřená na obou systémech. Dva dosud samostatné scénáře obnovy mise nyní běží i v běžné sadě. Nová spárovaná sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Po obnovení pracovního zdroje bylo znovu ověřeno 110/110 přenosných regresních testů včetně místního serveru a čtyři nativní kompilátorové kontroly Mac/Windows. Dvě samostatné opravy časování návratu vozidla vykazují úspěšné opakované testy ve vlastní vývojové sadě; jejich společná integrace s obnoveným zdrojem teprve zbývá. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, poškození vozidel na obou systémech, úplná kampaň a izolace savů zatím nejsou herně ověřené. Finální 1.0 ani nové spárované sestavení nevzniklo.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Příběhové cíle a trasa mají přesnou identitu pokusu o misi. Oprava zastaralé herní polohy a checkpointů během pauzy i obnovení NPC, kdy nedostupný model už neblokuje další postavy, prošly lokální sadou 111/111 regresí a cíleným testem místního relay. Úplná kampaň, cutscény, reálné vykreslení NPC a izolace uložených pozic stále nejsou herně ověřené."
+      "detail": "Opravy zastaralé polohy a checkpointů během pauzy, obnova NPC a pokračování po znovupřipojení prošly obnovenou lokální sadou 110/110 regresí. Úplná kampaň, cutscény, reálné vykreslení NPC a izolace uložených pozic stále nejsou herně ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Opravy sedadel vozidel, lokální dopravy, návratu stejného vozidla a falešného hlášení zásahů prošly 111/111 místních regresí. Sledování vitality NPC je experimentální, veřejné podklady popisují poškození vozidel ve Windows, ale jeho bezpečné fungování na Macu není doložené, potlačení lokální dopravy zůstává vypnuté. Sestavení, společná AI a živý test zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Obnovené opravy obsazení sedadel, lokální dopravy, neověřeného řidiče a falešného hlášení zásahů prošly 110/110 lokálních regresí a čtyřmi kontrolami nativního kódu. Další opravy časování návratu aut zatím čekají na sjednocení. Synchronizace poškození, společná AI a živý test zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T21:21:21.468Z",
+      "title": "Obnovený zdroj: 110/110 testů",
+      "detail": "Obnovený lokální zdroj prošel 110/110 přenosných regresí (včetně reálného místního serveru) a čtyřmi nativními kompilátorovými kontrolami Mac/Windows. Novější samostatné opravy návratu aut čekají na společnou integraci a ověření. Dřívější výsledek 111/111 platil pro odlišnou testovanou verzi. Žádné skutečné herní ověření ani nové vydání."
+    },
     {
       "time": "2026-12-27T11:46:10.679Z",
       "title": "Úplnější automatické testy: 111/111",
