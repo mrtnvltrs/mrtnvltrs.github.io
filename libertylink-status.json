@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T06:15:20.432Z",
+  "updatedAt": "2026-12-27T06:36:52.857Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nové zdrojové opravy sdílených vozidel, aktuálních sedadel a přesnějšího přehledu F10 prošly 98/98 místními přenosnými regresními testy, serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Předchozí dvojice Mac/Windows prošla všemi čtyřmi úlohami CI; nejnovější sjednocený kandidát s diagnostikou celistvosti světa se sestavuje. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nové zdrojové opravy sdílení světa při společné jízdě a identity blízkých hráčů prošly 98/98 přenosnými regresními testy, serverovou kontrolou, čtyřmi nativními kompilátorovými kontrolami a dalšími scénáři skutečných výřezů adaptérů. Přesná starší dvojice je sestavená; aktuální sjednocování a kompilace pokračují. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Nové místní testy důsledně ověřují aktuální řidiče a spolujezdce před označením scény za kompletní. F10 rozlišuje přesně ověřené, neúplné a starší herní záznamy. Nová diagnostika připravuje ověření úplnosti scény bez změny vlastního světa hosta. Vypínání jeho vlastní dopravy zůstává standardně vypnuté; poškození vozidel, společná AI a skutečné hraní zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Místní scénáře opravily chybu, která zastavila sdílení okolí při společné jízdě; ověřují vlastní řidičovo auto, spolujezdce, blízké avatary, odmítnutí zastaralé identity a neznámé polohy. Nová diagnostika rozlišuje nepřerušené a neověřené snímky. Vypínání vlastní dopravy zůstává standardně vypnuté; poškození vozidel, společná AI a skutečné hraní zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T06:36:52.857Z",
+      "title": "Identita spolujezdců a blízkých avatarů: nové zdrojové opravy",
+      "detail": "98/98 místních regresí a čtyři nativní kontroly prošly. Testy přímo vyjmutých z obou adaptérů opravily chybné vyloučení spolujezdce z okolního světa, odmítají neplatné pozice a recyklované objekty. Nová diagnostika nepřikrášluje mezery měření. Není to nové vydání ani důkaz funkčního hraní."
+    },
     {
       "time": "2026-12-27T06:15:20.432Z",
       "title": "Aktuální sedadla a F10: 98/98 místních regresních testů",
