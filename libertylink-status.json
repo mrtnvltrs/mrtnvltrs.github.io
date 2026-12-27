@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T06:36:52.857Z",
+  "updatedAt": "2026-12-27T07:16:25.875Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nové zdrojové opravy sdílení světa při společné jízdě a identity blízkých hráčů prošly 98/98 přenosnými regresními testy, serverovou kontrolou, čtyřmi nativními kompilátorovými kontrolami a dalšími scénáři skutečných výřezů adaptérů. Přesná starší dvojice je sestavená; aktuální sjednocování a kompilace pokračují. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nově sjednocený interní kandidát pro oba systémy prošel všemi čtyřmi úlohami CI a 98/98 přenosnými regresními testy včetně oprav sdílení okolí při společné jízdě a identity blízkých hráčů. Připraven je i postup bezpečného herního ověření. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,7 +16,7 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Předchozí přesná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně moderního Windows launcheru, jehož skutečné rozhraní má 24/24 úspěšných testů. Volba sdíleného světa je přímo u LAN připojení. Nejnovější sjednocený kandidát vyžaduje odpovídající sestavení a herní start."
+      "detail": "Nová přesná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně nativních adaptérů, moderního Windows launcheru a skutečného testu okna WebView2 bez hry. Volba sdíleného světa je přímo u LAN připojení. Skutečný start nové dvojice ve hře ještě zbývá."
     },
     {
       "id": "story",
@@ -58,7 +58,7 @@
       "id": "reports",
       "title": "Automatická hlášení chyb",
       "state": "tested",
-      "detail": "Bezpečná lokální anonymizovaná fronta prošla dílčími testy. Automatické odesílání produkčních hlášení a soukromí v živém prostředí zatím nejsou ověřené."
+      "detail": "Bezpečná lokální anonymizovaná fronta prošla dílčími testy. Nová offline souhrnná diagnostika explicitně vybraných testovacích logů prošla třemi syntetickými případy; nesděluje osobní identifikátory a sama nic neodesílá. Automatické produkční hlášení dosud není ověřeno."
     },
     {
       "id": "release",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T07:16:25.875Z",
+      "title": "Oba interní balíčky sestaveny ze stejného zdroje",
+      "detail": "Všechny čtyři úlohy CI a 98/98 přenosných regresí na Apple Silicon prošly. Připraveny odpovídající testovací balíčky Windows a macOS i bezpečný postup ověření světa a příběhu. Nejde o nové vydání; reálné společné hraní a izolace savů stále čekají na ověření."
+    },
     {
       "time": "2026-12-27T06:36:52.857Z",
       "title": "Identita spolujezdců a blízkých avatarů: nové zdrojové opravy",
