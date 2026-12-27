@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T05:01:40.437Z",
+  "updatedAt": "2026-12-27T05:12:46.430Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový společný zdroj prošel 94/94 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Ověřeno bezpečné odstraňování dvojitých herních entit a první část sdílené hledanosti, včetně zastaralých potvrzení a změny vzdálenosti hráčů. Předchozí macOS sestavení prošlo úspěšně; nejnovější opravy vyžadují odpovídající sestavení obou platforem. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečná policejní AI, příběh a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový společný zdroj prošel 95/95 místními přenosnými regresními testy, kompletní serverovou kontrolou a nativními kompilátorovými kontrolami. Opravené časování příběhových kontrolních bodů po opětovném připojení a přehlednější připojení v obou launcherech doplňují bezpečné chování herních entit a hledanosti. Předchozí dvojice Mac/Windows prošla všemi čtyřmi sestavovacími úlohami; nové změny a Windows rozhraní ještě vyžadují odpovídající sestavení. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečné hraní kampaně, policejní AI a finální 1.0 nejsou ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,13 +16,13 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Oba instalační balíčky vycházejí ze stejného d346ea4. Windows instalace/odinstalace a WebView2 okno prošly; Mac SwiftUI launcher, relay a makety správy účtů prošly. Vydané soubory mají ověřené SHA-256. Herní start přes launcher v obou směrech ještě vyžaduje ověření."
+      "detail": "Předchozí oba instalační balíčky vycházejí ze stejného zdroje, jejich sestavovací kontroly prošly. V novém zdroji je volba sdíleného světa přímo u LAN připojení na obou moderních launcherech; Mac kompilátorová a syntetická kontrola prostředí prošla. Windows DOM test je připravený a čeká na odpovídající sestavení; herní start v obou směrech ještě vyžaduje ověření."
     },
     {
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Opraveny zastaralé příběhové souřadnice a GPS trasa, vlastnictví příběhových aut a čerstvost experimentální kamery. Cílené místní síťové a nativní kontroly prošly. Kamera zůstává standardně vypnutá; úplná kampaň, cutscény a izolace uložených pozic stále nejsou herně ověřené."
+      "detail": "Opraveny zastaralé příběhové souřadnice, GPS trasa i kontrolní body po znovupřipojení nebo změně scény, vlastnictví příběhových aut a čerstvost experimentální kamery. Místní síťové a nativní kontroly prošly; úplná kampaň, cutscény a skutečná izolace uložených pozic stále nejsou herně ověřené."
     },
     {
       "id": "world",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T05:12:46.430Z",
+      "title": "Kontrolní body mise a LAN launchery: 95/95 místních regresních testů",
+      "detail": "Nové místní testy odmítají zastaralé kontrolní body po znovupřipojení. Volba sdíleného světa je v obou moderních launcherech přímo u připojení. Mac syntetické kontroly prošly; Windows rozhraní čeká na odpovídající test sestavení. Předchozí dvojice Mac/Windows prošla všemi čtyřmi úlohami CI. Žádné nové vydání ani důkaz funkčního hraní."
+    },
     {
       "time": "2026-12-27T05:01:40.437Z",
       "title": "Hledanost a bezpečný svět: 94/94 místních regresních testů",
