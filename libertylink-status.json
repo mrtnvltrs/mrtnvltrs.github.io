@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T07:36:04.933Z",
+  "updatedAt": "2026-12-27T08:22:26.566Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Přesná společná interní dvojice prošla všemi čtyřmi úlohami CI a 98/98 přenosnými regresními testy. Nové zdrojové opravy navíc prošly 99/99 regresí a čtyřmi nativními kontrolami: obnovení pohybu NPC, ověřené natočení a ochrana identity vozidla. Sjednocování s příběhovými opravami pokračuje. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nová společná interní dvojice prošla 4/4 úlohami CI a 101/101 přenosnými regresními testy; oprava spojení během pauzy a filmové scény je v sestavení. Další zdrojová oprava autoritativního návratu stejného vozidla prošla 104/104 regresí a čtyřmi nativními kontrolami, včetně opakovaného síťového testu bez druhé kopie. Její začlenění do společného buildu pokračuje. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -16,19 +16,19 @@
       "id": "launcher",
       "title": "Windows a Mac launcher",
       "state": "tested",
-      "detail": "Nová přesná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně nativních adaptérů, moderního Windows launcheru a skutečného testu okna WebView2 bez hry. Volba sdíleného světa je přímo u LAN připojení. Skutečný start nové dvojice ve hře ještě zbývá."
+      "detail": "Nová přesná společná dvojice Mac/Windows prošla všemi čtyřmi úlohami CI včetně nativních adaptérů, moderního Windows launcheru a testu okna WebView2 bez hry. 101/101 přenosných regresí. Skutečný start nové dvojice ve hře ještě zbývá."
     },
     {
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Opraveny zastaralé příběhové souřadnice, GPS trasa i kontrolní body po znovupřipojení nebo změně scény, vlastnictví příběhových aut a čerstvost experimentální kamery. Místní síťové a nativní kontroly prošly; úplná kampaň, cutscény a skutečná izolace uložených pozic stále nejsou herně ověřené."
+      "detail": "Příběhové cíle, trasa, postavy a souřadnice mají přesnou identitu pokusu o misi a obnovují se po prokázaném výpadku. Oprava udržení spojení při pauze a filmové scéně prošla síťovým testem a párovým CI. Úplná kampaň, cutscény a skutečná izolace uložených pozic stále nejsou herně ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Místní scénáře opravily chyby při společné jízdě a obsazení auta, zastaralý pohyb NPC po přerušení a falešně potvrzené natočení stojící postavy. Neověřená záměna vráceného vozidla je zablokovaná, úplný návrat stejného auta vyžaduje doplnění protokolu. Vlastní doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Opraven pohyb NPC a ochrana identity vozidla. Nový zdrojový protokol návratu stejného vozidla prošel 104/104 regresí, včetně pěti opakovaných síťových průchodů se syntetickými herními entitami: zachovává původní identitu a brání druhé kopii. Sjednocené sestavení a živý test zbývají. Lokální doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T08:22:26.566Z",
+      "title": "Ověřené zdrojové opravy návratu vozidla a příběhového spojení",
+      "detail": "104/104 zdrojových regresí, čtyři nativní kontroly a pět opakovaných síťových scénářů vrácení stejného auta prošlo. Společná dvojice s opravou příběhového spojení prošla 4/4 úlohami CI a 101/101 regresí. Nový protokol auta se teprve začleňuje; žádné herní potvrzení ani nové veřejné vydání."
+    },
     {
       "time": "2026-12-27T07:36:04.933Z",
       "title": "Obnovení pohybu NPC a bezpečná identita vozidla",
