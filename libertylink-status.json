@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T09:44:42.771Z",
+  "updatedAt": "2026-12-27T10:15:50.885Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 109/109 regresí; přidána oprava rozporů v obsazení vozidel NPC, které dříve mohly zneplatnit celý seznam světa. Opravy pauzy, zpožděného potvrzení návratu auta a identity NPC zůstávají ověřené v lokálních scénářích. Nová dvojice sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 109/109 regresí a cílenými scénáři obou nativních adaptérů. Opraveno falešné potvrzení potlačení lokální dopravy i práce s neznámým sedadlem vzdáleného hráče. Dřívější opravy synchronizace NPC, pauzy a návratu auta zůstávají ověřené lokálními testy. Nová spárovaná sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Opravy rozporů v obsazení vozidel NPC, zastaralých údajů o sedadlech a zpožděného potvrzení návratu stejného vozidla prošly 109/109 lokálních regresí včetně obou nativních adaptérů. Sestavení a živý test nového kandidáta zbývají. Lokální doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Opravy identity řidičů, rozporných sedadel NPC, neznámého obsazení vzdáleného hráče, potlačení lokální dopravy a zpožděného návratu stejného vozidla prošly 109/109 lokálních regresí. Úspěšné volání nativního příkazu není důkaz změny hustoty ve hře. Potlačení místní dopravy zůstává experimentální a vypnuté. Sestavení, poškození vozidel, společná AI a živý test zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T10:15:50.885Z",
+      "title": "Neznámé sedadlo a potlačení dopravy: 109/109 regresí",
+      "detail": "Obě platformy nyní odmítají neověřené obsazení sedadla bez přesazení nebo odstranění repliky. Neúspěšný příkaz k potlačení dopravy se již netváří jako úspěch. Cílené nativní scénáře a úplná lokální sada prošly; skutečná změna světa ve hře dosud není ověřená. Žádné nové vydání."
+    },
     {
       "time": "2026-12-27T09:44:42.771Z",
       "title": "Opravené rozpory v obsazení vozidel NPC",
