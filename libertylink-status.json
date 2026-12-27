@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T04:33:59.774Z",
+  "updatedAt": "2026-12-27T05:01:40.437Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový kandidát prošel 92/92 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami; závěrečné dvě testovací opravy prošly dalšími 3/3 scénáři. Ověřena ochrana identity řidičů a spolujezdců při opakovaném přidělení herních objektů. Nejnovější sestavení macOS vyžaduje opakování kvůli časování testů. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Finální 1.0 ani veřejná Community hra nejsou připravené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový společný zdroj prošel 94/94 místními přenosnými regresními testy, kompletní serverovou kontrolou a čtyřmi nativními kompilátorovými kontrolami. Ověřeno bezpečné odstraňování dvojitých herních entit a první část sdílené hledanosti, včetně zastaralých potvrzení a změny vzdálenosti hráčů. Předchozí macOS sestavení prošlo úspěšně; nejnovější opravy vyžadují odpovídající sestavení obou platforem. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Skutečná policejní AI, příběh a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Integrace řidičů a pasažérů, bezpečného přidělení a převodu vozidel i ochrany proti záměně herních objektů prošla místními testy. Synchronizace policie, dopravy, vizuálního poškození a stejného živého světa ještě vyžaduje ověření."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Řidiči, pasažéři a bezpečný životní cyklus herních entit prošly místními testy. První část sdílené hledanosti má ověřený přenos a ochranu před opožděným potvrzením. Skutečné chování policie, dopravy, vizuálního poškození a stejného živého světa ještě vyžaduje ověření."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T05:01:40.437Z",
+      "title": "Hledanost a bezpečný svět: 94/94 místních regresních testů",
+      "detail": "Prošla úplná serverová kontrola a nativní kontroly Mac/Windows. Přenos hledanosti odmítá staré potvrzení a neplatnou vzdálenost; samostatná kontrola zabraňuje odstranění obsazených vozidel. Dřívější Mac sestavení prošlo, nejnovější zdroj čeká na společnou kompilaci a skutečné ověření ve hře. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-27T04:33:59.774Z",
       "title": "Řidiči a spolujezdci: 92/92 místních regresních testů",
