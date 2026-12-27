@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T10:15:50.885Z",
+  "updatedAt": "2026-12-27T10:45:06.516Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 109/109 regresí a cílenými scénáři obou nativních adaptérů. Opraveno falešné potvrzení potlačení lokální dopravy i práce s neznámým sedadlem vzdáleného hráče. Dřívější opravy synchronizace NPC, pauzy a návratu auta zůstávají ověřené lokálními testy. Nová spárovaná sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nový lokální zdrojový kandidát prošel 109/109 regresí, čtyřmi nativními kompilátorovými kontrolami a cílenými scénáři. Při obnovení probíhající mise už jeden nedostupný model NPC neblokuje vytvoření dalších postav. Dřívější opravy synchronizace NPC, sedadel, pauzy a návratu auta zůstávají ověřené lokálními testy. Nová spárovaná sestavení a bezpečný živý test ještě zbývají. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -22,7 +22,7 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Příběhové cíle a trasa mají přesnou identitu pokusu o misi. Oprava oddělení živého spojení od staré herní polohy a checkpointů prošla ve sloučené lokální sadě 109/109 regresí, včetně pozastaveného hostitele a hosta. Úplná kampaň, cutscény a skutečná izolace uložených pozic stále nejsou herně ověřené."
+      "detail": "Příběhové cíle a trasa mají přesnou identitu pokusu o misi. Oprava zastaralé herní polohy a checkpointů během pauzy i obnovení NPC, kdy nedostupný model už neblokuje další postavy, prošly lokální sadou 109/109 regresí a cíleným testem místního relay. Úplná kampaň, cutscény, reálné vykreslení NPC a izolace uložených pozic stále nejsou herně ověřené."
     },
     {
       "id": "world",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T10:45:06.516Z",
+      "title": "Obnovení NPC v probíhající misi",
+      "detail": "Opraven problém, kdy jeden nedostupný model blokoval ostatní postavy. Test znovupřipojení přes místní server i 109/109 regresí a čtyři nativní kontroly prošly. Skutečné hraní, spárované sestavení a izolace pozic dosud nejsou ověřeny; žádné nové vydání."
+    },
     {
       "time": "2026-12-27T10:15:50.885Z",
       "title": "Neznámé sedadlo a potlačení dopravy: 109/109 regresí",
