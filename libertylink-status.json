@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T01:48:03.925Z",
+  "updatedAt": "2026-12-27T03:08:22.989Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Novější spárované interní testovací sestavení prošlo automatickými kontrolami obou platforem. Ve skutečném LAN testu se oba hráči vzájemně viděli, ale NPC a doprava se stále lišily. Prioritou je skutečný společný svět, stabilita a celý příběh. Finální 1.0 ani veřejná Community hra zatím nejsou připravené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nově sjednocený zdroj prošel 80/80 přenosnými regresními testy, kompletní serverovou kontrolou a nativní kontrolou obou platforem. Opraveny byly prokazatelné chyby značek hráčů, zastaralých stavů, sedadel a nastavení. Poslední skutečný LAN test potvrdil vzájemnou viditelnost hráčů, nikoli stejný svět NPC a dopravy. Nové zdrojové opravy čekají na sestavení a herní ověření; 1.0 ani veřejná Community hra nejsou připravené.",
   "milestones": [
     {
       "id": "stability",
@@ -22,13 +22,13 @@
       "id": "story",
       "title": "Příběhový co-op",
       "state": "working",
-      "detail": "Dílčí testy změn mise, trasy, kamery a herních cílů prošly. Opožděný výsledek staré mise nemá ovlivnit novou po připojení. Úplný průchod kampaní a izolace uložených pozic zatím nejsou ověřené."
+      "detail": "Opraveno přijímání zastaralých stavů, příběhových aktérů a checkpointů, včetně ověření při znovupřipojení. Dílčí síťové a nativní regresní testy prošly. Kompletní průchod kampaní a izolace uložených pozic stále nejsou ověřené."
     },
     {
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Ve skutečném LAN testu Windows a Mac se oba avatary navzájem zobrazily. Společný svět testem neprošel: NPC a vozidla byla odlišná. Probíhá oprava hostitelského záznamu světa, replikace, identity vozidel a bezpečného přenosu sedadel; nová interní sestavení stále vyžadují skutečné herní ověření."
+      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne společná NPC a vozidla. V novém zdroji prošly regresní testy oprav duplicitních a neaktualizovaných značek hráčů, identity sedadel, bezpečného životního cyklu replik a volitelného přenosu stavu chodců. Úplná synchronizace NPC, dopravy, policie a poškození vyžaduje skutečné herní ověření."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T03:08:22.989Z",
+      "title": "Sjednocený zdroj: 80/80 přenosných regresních testů",
+      "detail": "Prošla úplná serverová kontrola, přenosné i místní síťové scénáře a čtyři nativní kompilátorové kontroly. Opravy minimapy, starých herních stavů, traineru a nastavení byly sjednoceny. Skutečné společné hraní a kompletní svět zatím nebyly potvrzeny. Nejde o nové vydání."
+    },
     {
       "time": "2026-12-27T01:48:03.925Z",
       "title": "První potvrzená vzájemná viditelnost hráčů, svět stále ve vývoji",
