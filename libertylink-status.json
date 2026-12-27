@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T07:16:25.875Z",
+  "updatedAt": "2026-12-27T07:36:04.933Z",
   "version": "1.0",
   "releaseState": "0.5.0 Prerelease vydán; 1.0 ve vývoji",
   "latestRelease": "LibertyLink 0.5.0 Prerelease",
-  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Nově sjednocený interní kandidát pro oba systémy prošel všemi čtyřmi úlohami CI a 98/98 přenosnými regresními testy včetně oprav sdílení okolí při společné jízdě a identity blízkých hráčů. Připraven je i postup bezpečného herního ověření. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
+  "summary": "Experimentální LibertyLink 0.5.0 Prerelease zůstává dostupný pro Windows a Apple Silicon. Přesná společná interní dvojice prošla všemi čtyřmi úlohami CI a 98/98 přenosnými regresními testy. Nové zdrojové opravy navíc prošly 99/99 regresí a čtyřmi nativními kontrolami: obnovení pohybu NPC, ověřené natočení a ochrana identity vozidla. Sjednocování s příběhovými opravami pokračuje. Poslední skutečný LAN test potvrdil viditelnost hráčů, nikoli stejný svět. Společný živý svět, kampaň a finální 1.0 ještě nejsou herně ověřené.",
   "milestones": [
     {
       "id": "stability",
@@ -28,7 +28,7 @@
       "id": "world",
       "title": "Hráči a herní svět",
       "state": "working",
-      "detail": "Poslední skutečný LAN test potvrdil vzájemnou viditelnost avatarů, ale ne sdílený svět. Místní scénáře opravily chybu, která zastavila sdílení okolí při společné jízdě; ověřují vlastní řidičovo auto, spolujezdce, blízké avatary, odmítnutí zastaralé identity a neznámé polohy. Nová diagnostika rozlišuje nepřerušené a neověřené snímky. Vypínání vlastní dopravy zůstává standardně vypnuté; poškození vozidel, společná AI a skutečné hraní zbývají."
+      "detail": "Poslední skutečný LAN test potvrdil viditelnost avatarů, ale ne sdílený svět. Místní scénáře opravily chyby při společné jízdě a obsazení auta, zastaralý pohyb NPC po přerušení a falešně potvrzené natočení stojící postavy. Neověřená záměna vráceného vozidla je zablokovaná, úplný návrat stejného auta vyžaduje doplnění protokolu. Vlastní doprava zůstává standardně neskrývaná; poškození vozidel, společná AI a skutečné hraní zbývají."
     },
     {
       "id": "minigames",
@@ -68,6 +68,11 @@
     }
   ],
   "updates": [
+    {
+      "time": "2026-12-27T07:36:04.933Z",
+      "title": "Obnovení pohybu NPC a bezpečná identita vozidla",
+      "detail": "99/99 přenosných regresí, čtyři nativní kontroly a místní výřezy obou adaptérů prošly. Stojící NPC musí potvrdit natočení, přerušený pohyb se obnovuje z aktuálních dat a neověřený návrat auta se nesmí zaměnit se sousedním vozidlem. Nové opravy jsou zatím pouze v ověřeném zdroji, ne v předešlé testovací dvojici. Plný svět a příběh nejsou herně ověřené."
+    },
     {
       "time": "2026-12-27T07:16:25.875Z",
       "title": "Oba interní balíčky sestaveny ze stejného zdroje",
